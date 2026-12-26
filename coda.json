@@ -1,0 +1,10 @@
+[
+  {
+    "id": "test",
+    "file": "video/test.mp4",
+    "titolo": "Test",
+    "descrizione": "Video di prova",
+    "privacy": "private",
+    "quando": "2026-12-26T06:00:00Z"
+  }
+]
