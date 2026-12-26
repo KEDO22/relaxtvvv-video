@@ -33,5 +33,41 @@
     "categoria": "27",
     "privacy": "public",
     "quando": "2026-12-26T18:00:00+01:00"
+  },
+  {
+    "id": "perche-la-cipolla-fa-piangere",
+    "file": "video/perche-la-cipolla-fa-piangere.mp4",
+    "titolo": "Perché la cipolla fa piangere solo se la tagli? 🧅 #shorts",
+    "descrizione": "Una cipolla intera non fa lacrimare nessuno: il gas irritante nasce solo quando le sue cellule si rompono. E la lama conta più di quanto sembri.\n\nTu che trucco usi in cucina per non piangere, e funziona davvero?\n\nFonti: Royal Society of Chemistry (Propanethial S-oxide); University of Bristol, School of Chemistry (Molecule of the Month); Scientific American (What is the chemical process that causes my eyes to tear when I peel an onion?); Cornell University e arXiv 2505.06016 (Droplet Outbursts from Onion Cutting).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "cipolla",
+      "chimica",
+      "cucina",
+      "enzimi",
+      "lacrime",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2026-12-27T10:30:00+01:00"
+  },
+  {
+    "id": "perche-la-luna-mostra-sempre-la-stessa-faccia",
+    "file": "video/perche-la-luna-mostra-sempre-la-stessa-faccia.mp4",
+    "titolo": "Perché la Luna mostra sempre la stessa faccia? 🌕 #shorts",
+    "descrizione": "Sembra ferma, invece la Luna gira eccome. Il trucco è nel ritmo: un giro su sé stessa dura quanto un giro intorno alla Terra.\n\nSecondo te, un astronauta sulla faccia visibile vedrebbe la Terra sorgere e tramontare, oppure sempre nello stesso punto del cielo?\n\nFonti: NASA Science (Tidal Locking); BBC Sky at Night Magazine (Why we always see the same side of the Moon); University of Nevada, Las Vegas (Lunar tidal locking illustrated); Scientific American (How to see the lunar far side right here on Earth).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "luna",
+      "astronomia",
+      "spazio",
+      "gravità",
+      "terra",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2026-12-27T18:00:00+01:00"
   }
 ]
