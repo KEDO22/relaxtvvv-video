@@ -4,9 +4,34 @@
     "file": "video/perche-il-ghiaccio-galleggia.mp4",
     "titolo": "Perché il ghiaccio galleggia? 🧊 #shorts",
     "descrizione": "Quasi tutti i solidi affondano nel proprio liquido. Il ghiaccio no: ecco cosa succede alle molecole d'acqua quando gela.\n\nFonti: Penn State University (Earth 111), LibreTexts Chemistry (Structure of Ice).\nAnimazione originale, schema semplificato. Voce sintetica.\n\nQuale domanda vuoi vedere nel prossimo video?\n\n#scienza #fisica #curiosità",
-    "tag": ["scienza", "ghiaccio", "acqua", "fisica", "chimica", "curiosità scientifiche"],
+    "tag": [
+      "scienza",
+      "ghiaccio",
+      "acqua",
+      "fisica",
+      "chimica",
+      "curiosità scientifiche"
+    ],
     "categoria": "27",
     "privacy": "public",
     "quando": "2026-12-26T06:50:00Z"
+  },
+  {
+    "id": "perche-il-cielo-e-blu",
+    "file": "video/perche-il-cielo-e-blu.mp4",
+    "titolo": "Perché il cielo è blu? 🌤️ #shorts",
+    "descrizione": "L'aria è trasparente, eppure il cielo ha un colore. La colpa è delle molecole, che trattano il blu in modo molto diverso dal rosso.\n\nE secondo te, perché il cielo non è viola? Scrivi la tua ipotesi nei commenti!\n\nFonti: NASA Space Place (Why is the sky blue?); NOAA NESDIS / SciJinks; Physics FAQ, University of California Riverside.\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "cielo",
+      "luce",
+      "fisica",
+      "atmosfera",
+      "tramonto",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2026-12-26T18:00:00+01:00"
   }
 ]
