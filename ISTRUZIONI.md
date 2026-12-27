@@ -12,9 +12,13 @@ Pubblico: italiani 18-35, curiosi, non esperti. Una domanda di tutti i giorni, l
 - Frasi brevi, parole comuni, numeri scritti in lettere nel testo della voce.
 - La domanda per i commenti sta nella descrizione (specifica, non "metti like").
 
-## Voce
-- Supertonic 3 (kit/voce.py), scelta il 27/12/2026 perche la precedente era troppo robotica. Si cambia con VOCE. Se il modello non si scarica, NON tornare alla vecchia voce e non accodare: segnalalo a Valentin.
-- Frasi parlate e naturali, con virgole dove si respira. Una frase completa vale piu di due spezzoni.
+## Voce: Google Gemini TTS, tramite Zapier (scelta il 27/12/2026)
+- Azione Zapier "Generate Audio" di Google AI Studio (Gemini): modello gemini-3.8-flash-tts, voce Sulafat, apiVersion v1beta. In "prompt" SOLO il testo da leggere, identico a testo.json: una riga vuota tra le scene, nessuna indicazione di regia.
+- UNA sola richiesta al giorno con i testi dei 2 episodi di fila (Zapier gratuito: 100 operazioni al mese; Gemini gratuito: circa 10 richieste al giorno). Al massimo 1 nuovo tentativo.
+- Scarica il wav dal link in "url" con curl (il dominio zapier-dev-files.s3.amazonaws.com e autorizzato), poi `python3 kit/voce.py AUDIO.wav episodi/ID1 episodi/ID2`: controlla che l'audio dica il testo e calcola i tempi. Leggi le differenze che stampa: se una parola e sbagliata davvero, rigenera.
+- Se la voce non si puo generare o scaricare, NON usare altre voci e NON accodare: avvisa Valentin nella prima riga. Le voci sintetiche precedenti le ha bocciate.
+- Mai scrivere chiavi o password nell'archivio: e pubblico.
+- Frasi parlate e naturali, con virgole dove si respira.
 
 ## Fatti
 - Almeno 2 fonti autorevoli e indipendenti (universita, enti, riviste, enciclopedie scientifiche) lette davvero. Se divergono, cambia tema.
@@ -28,10 +32,10 @@ Pubblico: italiani 18-35, curiosi, non esperti. Una domanda di tutti i giorni, l
 - I 2 video dello stesso giorno: materie diverse.
 
 ## Passi
-1. `pip install --break-system-packages sherpa-onnx soundfile cairocffi scipy pillow`
+1. `pip install --break-system-packages faster-whisper soundfile cairocffi scipy pillow`
 2. `episodi/ID/testo.json`  {"frasi": [["frase","frase"], ["..."]]}  una lista per scena
 3. `episodi/ID/scene.py`  `from base import *`, una funzione(c,t,g,s) per scena in SC, effetti in FX (t: secondi nella scena, g: secondi totali, s: tempi). Esempio completo: episodi/perche-il-ghiaccio-galleggia
-4. `python3 kit/monta.py episodi/ID --prova` e GUARDA prova.png: niente testi tagliati o sovrapposti, titoli tra y 200 e 460, disegno tra 480 e 1320, sottotitoli sotto 1340, nulla di importante sotto 1650 o oltre x 950 in basso.
+4. Genera la voce (vedi "Voce") e lancia kit/voce.py; poi `python3 kit/monta.py episodi/ID --prova` e GUARDA prova.png: niente testi tagliati o sovrapposti, titoli tra y 200 e 460, disegno tra 480 e 1320, sottotitoli sotto 1340, nulla di importante sotto 1650 o oltre x 950 in basso.
 5. `python3 kit/monta.py episodi/ID`, poi controlla alcuni fotogrammi del video finito.
 6. `episodi/ID/scheda.json`: titolo (domanda, 40-70 caratteri, con #shorts), descrizione (2 frasi + domanda per i commenti), fonti (2+), tag (4-8).
 7. `python3 kit/accoda.py episodi/ID`, poi commit e push su main.

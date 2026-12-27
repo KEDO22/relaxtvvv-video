@@ -1,19 +1,9 @@
-"""python3 kit/monta.py episodi/ID [--prova]   voce -> scene -> sonoro -> episodi/ID/_lavoro/finale.mp4"""
+"""python3 kit/monta.py episodi/ID [--prova]   (prima: kit/voce.py) scene -> sonoro -> episodi/ID/_lavoro/finale.mp4"""
 import sys,os,json,subprocess
 from multiprocessing import Pool
 EP=os.path.abspath(sys.argv[1]);os.environ['EPISODIO']=EP;L=EP+'/_lavoro';os.makedirs(L,exist_ok=True)
 sys.path[:0]=[os.path.dirname(os.path.abspath(__file__)),EP]
 import numpy as np,soundfile as sf
-def voce():
-    from voce import crea,SR
-    parla=crea();S=json.load(open(EP+'/testo.json'))['frasi'];t=.15;out=[np.zeros(int(.15*SR))];tm=[]
-    for s in S:
-        sc=dict(start=t if tm else 0,frasi=[])
-        for f in s:
-            a=parla(f);sc['frasi'].append([f,t,t+len(a)/SR]);out+=[a,np.zeros(int(.16*SR))];t+=len(a)/SR+.16
-        out.append(np.zeros(int(.16*SR)));t+=.16;sc['end']=t;tm.append(sc)
-    tm[-1]['end']+=.5;out.append(np.zeros(int(.5*SR)));a=np.concatenate(out);sf.write(L+'/voce.wav',a/abs(a).max()*.85,SR);json.dump(tm,open(L+'/tempi.json','w'),ensure_ascii=False,indent=1)
-    for s in tm: print(f"{s['start']:.2f}-{s['end']:.2f}",[f[0] for f in s['frasi']])
 def suono(T,FX):
     from scipy.signal import resample_poly,butter,sosfilt
     SR=48000;v,q=sf.read(L+'/voce.wav');v=resample_poly(v,SR,q);N=round(T[-1]['end']*SR);v=np.pad(v,(0,max(0,N-len(v))))[:N];t=np.arange(N)/SR;m=np.zeros(N)
@@ -29,7 +19,7 @@ def suono(T,FX):
         else: m+=e[2]*(a>0)*np.exp(-np.clip(a,0,9)*6)*(np.sin(2*np.pi*e[3]*a)+.4*np.sin(2*np.pi*e[3]*2.76*a))
     d=1-.45*np.clip(sosfilt(butter(1,3,fs=SR,output='sos'),abs(v))/.08,0,1);x=v*.95+m*d;x[-int(.35*SR):]*=np.linspace(1,0,int(.35*SR));sf.write(L+'/mix.wav',np.stack([x,x],1)/max(1,abs(x).max()/.95),SR)
 if __name__=='__main__':
-    if not os.path.exists(L+'/tempi.json') or os.path.getmtime(L+'/tempi.json')<os.path.getmtime(EP+'/testo.json'): voce()
+    assert os.path.exists(L+'/tempi.json') and os.path.getmtime(L+'/tempi.json')>=os.path.getmtime(EP+'/testo.json'),'manca la voce aggiornata: genera l\'audio con Gemini TTS, poi kit/voce.py'
 import base,scene
 W,H,FPS,C=base.W,base.H,base.FPS,base.C;T=base.T
 def frame(i,t):
