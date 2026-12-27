@@ -81,10 +81,6 @@ def piove(c,g,x0,x1,y0,n,a=1,yf=None):
     for i in range(n):
         q=RN[i+200];x=x0+(x1-x0)*q[0];yb=yf(x) if yf else 700;u=(g*(.9+.3*q[1])+q[2])%1;y=y0+(yb-y0)*u;goccia(c,x,y,8,a=a)
 def cresta(x): return float(np.interp(x,[-10,60,120,200,255,300,370,400,470],[560,600,540,650,635,720,825,875,900]))
-def s0(c,t,g,s):
-    scena(c,g,150,1);nube(c,150,512,.72)
-    tit(c,'Perché il mare',300,112);tit(c,'è salato?',430,142,GI);t1=t_(0,1);a=ease((t-t1)/.3)
-    targa(c,'fiume: dolce',250,1000,42,(.60,.93,1),a);targa(c,'mare: salato',810,800,42,GI,a);nota(c)
 def lente(c,x,y,r,n,g,col1,col2,seed):
     c.save();c.arc(x,y,r,0,7);c.clip();q=C.LinearGradient(0,y-r,0,y+r);q.add_color_stop_rgb(0,*col1);q.add_color_stop_rgb(1,*col2);c.set_source(q);c.paint();k=0
     P=[]
@@ -96,7 +92,7 @@ def lente(c,x,y,r,n,g,col1,col2,seed):
     c.arc(x,y,r,0,7);c.set_line_width(18);c.set_source_rgb(.36,.12,.16);c.stroke();c.arc(x,y,r-10,0,7);c.set_line_width(5);rgba(c,GI);c.stroke()
 def s1(c,t,g,s):
     t1=t_(1,1);cielo(c,(.86,.40,.34),(.99,.72,.50))
-    tit(c,'Sale nei fiumi?' if t<t1 else 'Troppo poco',310,108);tit(c,'Sì, un po\'' if t<t1 else 'per sentirlo',430,84,GI,ease((t-.9)/.3) if t<t1 else 1)
+    tit(c,'Perché il mare' if t<t1 else 'Nei fiumi è poco',310,108);tit(c,'è salato?' if t<t1 else 'e non lo senti',430,100 if t<t1 else 84,GI)
     z=pop(t/.45+.25);lente(c,290,850,225*z,2,g,(.62,.92,.97),(.30,.70,.85),40);z=pop((t-.15)/.45+.1);lente(c,790,850,225*z,70,g,TE,TS,140)
     targa(c,'fiume',290,1175,54,(.60,.93,1));targa(c,'mare',790,1175,54,GI);nota(c,'granelli di sale: schema semplificato')
 # roccia vista da vicino
@@ -166,9 +162,9 @@ def s4(c,t,g,s):
         if k<1: targa(c,'il suo sale',bx,670,42,GI)
         else: targa(c,'il suo sale',bx,670,42,GI)
         tit(c,'Circa 35 grammi',320,108,GI);tit(c,'di sale per chilo',430,72)
-def s5(c,t,g,s):
-    t1=t_(5,1);cielo(c,(.93,.50,.38),(1,.84,.62));solex(c,150,590,46,g);B=1240;S=620/155  # px per metro
-    k=ease((t-.5)/(t1-.5+1.6));hs=155*S*k
+def citta(c,t,g,s):
+    t1=t_(0,1);cielo(c,(.93,.50,.38),(1,.84,.62));solex(c,150,590,46,g);B=1240;S=620/155  # px per metro
+    k=.10+.90*ease((t+.1)/(t1+1.2));hs=155*S*k
     for x,w,m,col in ((70,150,28,(.52,.26,.30)),(240,120,60,(.60,.30,.32)),(700,140,45,(.56,.28,.31)),(860,150,75,(.50,.24,.29))):
         c.rectangle(x,B-m*S,w,m*S);rgba(c,col);c.fill()
         for i in range(int(w//34)):
@@ -191,10 +187,10 @@ def s5(c,t,g,s):
     c.set_line_width(8);rgba(c,(.36,.10,.16));c.set_line_cap(C.LINE_CAP_ROUND);c.move_to(1030,B);c.line_to(1030,B-150*S);c.stroke()
     for mm in (0,50,100,150): c.move_to(1008,B-mm*S);c.line_to(1050,B-mm*S);c.stroke()
     for mm in (50,100,150): targa(c,f'{mm} m',935,B-mm*S+13,36)
-    if t<t1: tit(c,'Tutto il sale',310,108);tit(c,'sparso sulla terra',420,76,GI)
-    else: tit(c,'Oltre 150 metri',320,112,GI);tit(c,'come 40 piani',430,72)
-def s6(c,t,g,s):
+    if t<t1: tit(c,'Tutto il sale',310,116,GI);tit(c,'del mare',430,104)
+    else: tit(c,'40 piani',320,136,GI);tit(c,'sepolti dal sale',430,80)
+def s5(c,t,g,s):
     k=ease(t/.7);scena(c,g,150,1);nube(c,150,512,.72+.13*k,mix((.98,.93,.92),(.80,.74,.78),k));piove(c,g,10,250,545,16,k,cresta)
     tit(c,'E ricomincia',350,120,GI);nota(c)
-SC=[s0,s1,s2,s3,s4,s5,s6]
-FX=[('plop',.1,.18),('plop',T[1]['start']+.05,.12),('plop',T[1]['start']+.2,.14)]+[('plop',T[2]['start']+.35*k,.07) for k in range(7)]+[('ding',f(3,1)+.1,.06,880)]+[('ding',f(4,1)+.8+.22*k,.03,700+80*k) for k in range(8)]+[('plop',f(5,1)+1.5,.2),('ding',f(5,1)+1.5,.07,590)]+[('plop',T[6]['start']+.3*k,.08) for k in range(6)]
+SC=[citta,s1,s2,s3,s4,s5]
+FX=[('plop',.06*k*k+.05,.12) for k in range(6)]+[('plop',f(0,1)+1.1,.2),('ding',f(0,1)+1.1,.07,590),('plop',T[1]['start']+.05,.12),('plop',T[1]['start']+.2,.14)]+[('plop',T[2]['start']+.35*k,.07) for k in range(7)]+[('ding',f(3,1)+.1,.06,880)]+[('ding',f(4,1)+.8+.22*k,.03,700+80*k) for k in range(8)]+[('plop',T[5]['start']+.3*k,.08) for k in range(6)]

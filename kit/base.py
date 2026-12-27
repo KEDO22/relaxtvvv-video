@@ -52,7 +52,7 @@ def fall(t,t0,y0,yeq,kind):
     if kind=='su': return yeq+(-60*math.cos(5.2*u)+150*math.sin(5.2*u))*math.exp(-1.7*u),.25*math.cos(4*u)*math.exp(-1.2*u)+.05*math.sin(1.6*u)
 def sotto(c,t,s):
     for f,a,b in s['frasi']:
-        if a-.05<=t<b+.2:
+        if a-.05<=t<b+.1:
             w=f.split();font(c,62);rows=[[]]
             for x in w:
                 if c.text_extents(' '.join(rows[-1]+[x]))[4]>860: rows.append([])

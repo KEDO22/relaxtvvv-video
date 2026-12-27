@@ -67,14 +67,21 @@ def fari(c,x,a):
     g=C.RadialGradient(x,900,30,x,900,620);g.add_color_stop_rgba(0,1,.94,.68,.30*a);g.add_color_stop_rgba(1,1,.9,.6,0);c.set_source(g);c.paint()
 def batti(t,*ts): return 1-.95*max([0]+[1-abs(t-a)/.12 for a in ts])
 def s0(c,t,g,s):
-    k=.82+.18*math.sin(g*2.4);vicolo(c,g,k,.55,batti(t,1.7));fari(c,W/2+240*math.sin(g*1.3),1)
-    tit(c,'Perché gli occhi dei gatti',300,90);tit(c,'brillano al buio?',420,116,LU)
+    t1=t_(0,1)
+    if t<t1-.05:
+        # primo piano: gli occhi si accendono di colpo nel nero
+        sh=min(1,.25+ease(t/.28)*.75);z=560-150*ease(t/1.5)
+        fondo(c,(.002,.012,.016),(.01,.045,.045));muso(c,W/2,930,z,sh,.10*ease((t-.25)/.8),batti(t,1.05),g)
+        tit(c,'Sembrano accesi',330,112,LU)
+    else:
+        vicolo(c,g,.82+.18*math.sin(g*2.4),.55,1);fari(c,W/2+240*math.sin(g*1.3),1)
+        tit(c,'Ma non fanno luce',330,104)
 def s1(c,t,g,s):
-    t1=t_(1,1);b=ease((t-t1+.05)/.7);l=.75*(1-b)
+    t1=t_(1,1);b=ease((t-.15)/.6)*(1-ease((t-t1)/.35));l=.75*(1-b)
     fondo(c,mix((.03,.13,.14),(.004,.01,.012),b),mix((.09,.26,.24),(.008,.02,.022),b))
-    alone(c,W/2,880,560,(1,.92,.6),.35*(1-b));muso(c,W/2,950,300,1-b,l,batti(t,.95),g)
-    if t<t1-.05: tit(c,'Fanno luce da soli?',320,92);tit(c,'No',445,120,(1,.50,.42),ease((t-.5)/.25))
-    else: tit(c,'Buio totale',320,112);tit(c,'niente bagliore',430,78,(.62,.78,.78),ease((t-t1-.35)/.3))
+    alone(c,W/2,880,560,(1,.92,.6),.35*(1-b));muso(c,W/2,950,300,1-b,l,batti(t,t1+.8),g)
+    if t<t1-.05: tit(c,'Buio totale',320,112);tit(c,'niente bagliore',430,78,(.62,.78,.78),ease((t-.6)/.3))
+    else: tit(c,'Perché gli occhi dei gatti',310,90);tit(c,'brillano?',435,124,LU)
 # occhio in sezione: luce da sinistra, retina in fondo a destra, specchio nella parte alta del fondo
 EX,EY,ER=690,880,300
 LX,LY=EX-205,EY
@@ -199,4 +206,4 @@ def s6(c,t,g,s):
                 v=(u*.8+j/3)%1;c.arc(W/2+d*74,732,34+80*v,0,7);c.set_line_width(6);rgba(c,LU,.5*(1-v)*ease(u/.3));c.stroke()
         tit(c,'Ecco il bagliore',350,112,LU)
 SC=[s0,s1,s2,s3,s4,s5,s6]
-FX=[('plop',f(1,1)+.2,.16),('ding',f(2,1)+1.3,.05,740),('ding',f(3,1)+.4,.07,1180),('ding',f(3,1)+.7,.05,1480)]+[('plop',f(4,0)+.35*k,.09) for k in range(5)]+[('ding',T[5]['start']+.5,.06,980)]+[('plop',f(5,1)-.1+.14*k,.10) for k in range(6)]+[('ding',f(6,1),.07,1320)]
+FX=[('ding',.08,.10,980),('ding',.16,.07,1480),('plop',f(0,1),.14),('plop',f(1,0)+.2,.16),('ding',f(1,1)+.1,.05,980),('ding',f(2,1)+1.3,.05,740),('ding',f(3,1)+.4,.07,1180),('ding',f(3,1)+.7,.05,1480)]+[('plop',f(4,0)+.35*k,.09) for k in range(5)]+[('ding',T[5]['start']+.5,.06,980)]+[('plop',f(5,1)-.1+.14*k,.10) for k in range(6)]+[('ding',f(6,1),.07,1320)]
