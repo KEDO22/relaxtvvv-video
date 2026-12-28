@@ -105,5 +105,41 @@
     "categoria": "27",
     "privacy": "public",
     "quando": "2026-12-28T18:00:00+01:00"
+  },
+  {
+    "id": "perche-il-popcorn-scoppia",
+    "file": "video/perche-il-popcorn-scoppia.mp4",
+    "titolo": "Perché il popcorn scoppia e si rivolta? 🍿 #shorts",
+    "descrizione": "Un chicco di mais da popcorn è una piccola pentola a pressione: l'acqua chiusa dentro si scalda, la buccia resiste fino a circa 180 °C, poi cede. L'amido si gonfia in una schiuma e finisce all'esterno.\n\nSecondo te, perché in fondo alla pentola resta sempre qualche chicco che non scoppia?\n\nFonti: Virot e Ponomarenko, Journal of the Royal Society Interface 2015 (Popcorn: critical temperature, jump and sound); Purdue University, College of Agriculture (What's under the shell of this popular snack?); Scientific American (Explore the pop in popcorn); Scientific American (Popcorn physics 101: how a kernel pops).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "popcorn",
+      "fisica",
+      "cucina",
+      "vapore",
+      "mais",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2026-12-29T12:30:00+01:00"
+  },
+  {
+    "id": "come-fa-il-geco-a-camminare-sul-soffitto",
+    "file": "video/come-fa-il-geco-a-camminare-sul-soffitto.mp4",
+    "titolo": "Come fa il geco a camminare sul soffitto? 🦎 #shorts",
+    "descrizione": "Niente colla e niente ventose: sotto le zampe del geco ci sono centinaia di migliaia di peli microscopici, divisi in punte così piccole che bastano le forze tra molecole (forze di van der Waals) a tenerlo su.\n\nSe avessi mani così anche tu, che cosa scaleresti per primo?\n\nFonti: Autumn e colleghi, Nature 2000 (Adhesive force of a single gecko foot-hair); Scientific American (How geckos get a grip); Scientific American (How do gecko lizards unstick themselves?); University of Vermont (Why can geckos walk across ceilings?).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "geco",
+      "animali",
+      "biologia",
+      "natura",
+      "molecole",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2026-12-29T18:00:00+01:00"
   }
 ]
