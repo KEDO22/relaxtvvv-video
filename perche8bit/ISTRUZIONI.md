@@ -1,6 +1,6 @@
 # Perché 8bit: come si produce un video
 
-Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Curiosità di tutti i giorni in pixel art, con voce italiana. Pubblico: chiunque, non esperti. Un'altra cosa nello stesso archivio, "40 Secondi di Scienza" (cartella principale), è un canale diverso: NON toccare i suoi file.
+Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Curiosità di tutti i giorni in pixel art, con voce italiana. Pubblico: chiunque, non esperti. Questo progetto è separato da tutto il resto: si lavora SOLO dentro `perche8bit/`. Il resto dell'archivio non lo riguarda: non leggerlo, non usarlo, non modificarlo.
 
 Uscite: Short lunedì, mercoledì, venerdì 18:30; video lungo domenica 14:00. Uno script Google legge `perche8bit/coda.json` ogni 15 minuti e pubblica all'orario scritto. Quindi mettere in coda = pubblicare.
 
@@ -24,14 +24,14 @@ Lingua: parlata, frasi brevi, parole comuni, virgole dove si respira. Dai del tu
 - Ogni fatto con almeno 2 fonti autorevoli lette davvero (università, enti, riviste, istituzioni). Se divergono, usa la versione prudente o cambia tema. Tutto quello che è disegnato deve essere giusto, oppure segnato "non in scala" o "schema".
 - Consigli di sicurezza (fuoco, mare, auto, truffe): solo se confermati da fonti ufficiali, meglio italiane (Vigili del Fuoco, Polizia di Stato, ACI, Guardia Costiera, Banca d'Italia).
 - Vietati: medicina e diete, politica, religione, cronaca e tragedie (mai nominare Crans-Montana), persone reali, marchi, personaggi noti, canzoni o testi altrui, istruzioni per fare danni o truffe, contenuti pensati per bambini piccoli.
-- Niente temi già trattati qui (coda.json, TEMI.md) o su "40 Secondi di Scienza" (`../coda.json`).
+- Niente temi già trattati (coda.json, TEMI.md).
 
 ## Varietà (obbligatoria)
 YouTube toglie i guadagni ai video che sembrano fatti in serie. Quindi ogni video ha testo, disegni, ambienti, colori, musica principale e forma del racconto NUOVI. Si possono riusare solo i mattoncini del kit (font, riquadro, palazzi, persone, cieli). Prima di disegnare guarda le `scene.py` degli ultimi 3 episodi e fai qualcosa di diverso. Meglio un video in meno che uno fotocopia.
 
 ## Voce
 - Azione Zapier "Generate Audio" di Google AI Studio (Gemini): modello `gemini-3.8-flash-tts`, voce `Sulafat`, apiVersion `v1beta`. In "prompt" SOLO il testo di `_lavoro/parteN.txt`, identico.
-- Una richiesta per lo Short, una per ogni parte del video lungo (di solito 3). Al massimo 1 nuovo tentativo in tutto. Gemini gratuito: circa 10 richieste al giorno e 3 al minuto, in comune con "40 Secondi di Scienza". Zapier gratuito: 100 operazioni al mese, in comune anche quelle.
+- Una richiesta per lo Short, una per ogni parte del video lungo (di solito 3). Al massimo 1 nuovo tentativo in tutto. Limiti gratuiti: Gemini circa 10 richieste al giorno e 3 al minuto; Zapier 100 operazioni al mese. Questo canale deve usarne al massimo 35 al mese.
 - Scarica il wav dal link in "url" con curl.
 - Se la voce non si può generare: NON usare altre voci, NON mettere in coda, NON attivare niente a pagamento. Avvisa Valentin.
 
