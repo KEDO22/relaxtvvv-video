@@ -4,9 +4,22 @@
   "file": "video/sotto-venezia.mp4",
   "titolo": "Sotto Venezia c'è una foresta 🌲 #shorts",
   "descrizione": "Venezia sta in piedi su milioni di tronchi piantati nel fango, uno accanto all'altro. Non arrivano alla roccia: stringono il fango finché diventa duro. E lì sotto, senza ossigeno, il legno dura secoli.\n\nE tu, quanti tronchi pensi che ci siano in tutto? Scrivilo nei commenti.\n\nFonti: CNR-IVALSA, studio sulle fondazioni lignee del Ponte di Rialto (2019); Geopop, Come hanno costruito le fondazioni di Venezia; BBC, la foresta capovolta di Venezia. Le stime sui pali di Rialto variano da circa 12.000 a 14.000.\nAnimazione originale, disegni semplificati. Voce sintetica.\n\n#venezia #curiosità #8bit",
-  "inglese": {"titolo": "There's a forest under Venice 🌲 #shorts", "descrizione": "Venice stands on millions of tree trunks driven into the mud. They never reach the rock: they squeeze the mud until it turns hard. And without oxygen, the wood lasts for centuries.\n\nHow many trunks do you think there are?\n\nOriginal animation, simplified drawings. Synthetic voice."},
-  "tag": ["venezia", "curiosità", "8 bit", "pixel art", "come funziona", "ingegneria", "italia"],
-  "categoria": "27", "privacy": "public", "quando": "2026-12-30T18:30:00+01:00"
+  "inglese": {
+   "titolo": "There's a forest under Venice 🌲 #shorts",
+   "descrizione": "Venice stands on millions of tree trunks driven into the mud. They never reach the rock: they squeeze the mud until it turns hard. And without oxygen, the wood lasts for centuries.\n\nHow many trunks do you think there are?\n\nOriginal animation, simplified drawings. Synthetic voice."
+  },
+  "tag": [
+   "venezia",
+   "curiosità",
+   "8 bit",
+   "pixel art",
+   "come funziona",
+   "ingegneria",
+   "italia"
+  ],
+  "categoria": "27",
+  "privacy": "public",
+  "quando": "2026-12-30T18:30:00+01:00"
  },
  {
   "id": "cosa-ce-sotto-italia",
@@ -14,8 +27,48 @@
   "miniatura": "video/cosa-ce-sotto-italia.png",
   "titolo": "Cosa c'è sotto l'Italia? Venezia, Pisa, Napoli e Roma viste da sotto",
   "descrizione": "Una città in piedi su una foresta, una costruita sul vuoto, una torre che doveva cadere e una chiesa sopra una chiesa sopra una casa. Prendiamo un ascensore e andiamo a vedere cosa c'è sotto l'Italia.\n\n0:00 Quattro storie vere\n0:26 Venezia\n2:17 Pisa\n4:32 Napoli\n6:12 Roma\n7:46 E sotto casa tua?\n\nScrivi la tua città nei commenti: la prossima fermata la scegli tu.\n\nFonti principali: CNR-IVALSA (pali del Ponte di Rialto); Geopop; BBC; University of Bristol e Roma Tre (la Torre di Pisa e i terremoti); NOVA/PBS (il recupero della Torre di Pisa); ISPRA (cavità di Napoli); Wanted in Rome e Basilica di San Clemente (i livelli sotterranei).\nAnimazione originale, disegni semplificati e in parte non in scala. Voce sintetica.\n\n#italia #curiosità #8bit",
-  "inglese": {"titolo": "What lies beneath Italy? Venice, Pisa, Naples and Rome from below", "descrizione": "A city standing on a forest, one built on empty space, a tower that should have fallen, and a church on top of a church on top of a house. Take the elevator and see what lies beneath Italy.\n\n0:00 Four true stories\n0:26 Venice\n2:17 Pisa\n4:32 Naples\n6:12 Rome\n7:46 And under your house?\n\nOriginal animation, simplified drawings, partly not to scale. Synthetic voice."},
-  "tag": ["italia", "venezia", "torre di pisa", "napoli sotterranea", "roma sotterranea", "curiosità", "8 bit", "pixel art", "storia", "ingegneria"],
-  "categoria": "27", "privacy": "public", "quando": "2026-12-31T14:00:00+01:00"
+  "inglese": {
+   "titolo": "What lies beneath Italy? Venice, Pisa, Naples and Rome from below",
+   "descrizione": "A city standing on a forest, one built on empty space, a tower that should have fallen, and a church on top of a church on top of a house. Take the elevator and see what lies beneath Italy.\n\n0:00 Four true stories\n0:26 Venice\n2:17 Pisa\n4:32 Naples\n6:12 Rome\n7:46 And under your house?\n\nOriginal animation, simplified drawings, partly not to scale. Synthetic voice."
+  },
+  "tag": [
+   "italia",
+   "venezia",
+   "torre di pisa",
+   "napoli sotterranea",
+   "roma sotterranea",
+   "curiosità",
+   "8 bit",
+   "pixel art",
+   "storia",
+   "ingegneria"
+  ],
+  "categoria": "27",
+  "privacy": "public",
+  "quando": "2026-12-31T14:00:00+01:00"
+ },
+ {
+  "id": "topo-buco-matita",
+  "formato": "corto",
+  "filone": "animali contro di te",
+  "file": "video/topo-buco-matita.mp4",
+  "titolo": "Un topo entra da un buco largo come una matita 🐭 #shorts",
+  "descrizione": "Un buco da sei millimetri nel muro, per te, non è niente. Per un topo di casa è una porta. Ecco come fa a passarci, perché la schiuma da sola non lo ferma e come controllare casa tua con una matita.\n\nQuanti buchi hai trovato? Scrivilo nei commenti.\n\nFonti: CDC, How to Seal Up to Prevent Rodents; University of Missouri Extension, Controlling House Mice; Vermont Agency of Agriculture, Rodents: The Inside Story.\nAnimazione originale, disegni semplificati e in parte non in scala. Voce sintetica.\n\n#animali #curiosità #8bit",
+  "inglese": {
+   "titolo": "A mouse can get in through a hole as wide as a pencil 🐭 #shorts",
+   "descrizione": "A six-millimetre hole in the wall means nothing to you. To a house mouse, it's a door. Here's how it squeezes through, why foam alone won't stop it, and how to check your home with a pencil.\n\nHow many holes did you find? Tell us in the comments.\n\nOriginal animation, simplified drawings, partly not to scale. Synthetic voice."
+  },
+  "tag": [
+   "topi",
+   "curiosità",
+   "animali",
+   "casa",
+   "8 bit",
+   "pixel art",
+   "come funziona"
+  ],
+  "categoria": "27",
+  "privacy": "public",
+  "quando": "2027-01-01T18:30:00+01:00"
  }
 ]

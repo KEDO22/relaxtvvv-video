@@ -1,0 +1,14 @@
+{"scene": [
+ ["s1", ["Vedi questo buco?", "È largo come una matita."], 0],
+ ["s2", ["Per te non è niente. Per lui, è la porta di casa tua."], 0.3],
+ ["s3", ["Ma come fa a passarci?", "Non è di gomma: le ossa ce le ha, proprio come te."], 0],
+ ["s4", ["Prima, prende le misure.", "Con i baffi tocca i bordi, e capisce se ci passa."], 0.2],
+ ["s5", ["Poi infila la testa.", "Il cranio è duro, non si schiaccia. È lui che decide."], 0.2],
+ ["s6", ["Se passa la testa, è fatta.", "Le costole si piegano, il corpo si allunga, e..."], 0.7],
+ ["s7", ["È in cucina."], 0.6],
+ ["s8", ["E se è una femmina, auguri.", "Può fare anche dieci cucciolate in un anno."], 0.3],
+ ["s9", ["Pensi di chiudere il buco con la schiuma?", "Quella, se la rosicchia."], 0.5],
+ ["s10", ["Serve il metallo.", "Lana d'acciaio dentro, e sigillante intorno."], 0.4],
+ ["s11", ["Vuoi sapere se casa tua è sicura?", "Prendi una matita, e fai il giro dei muri.", "Dove entra lei, può entrare anche lui."], 0.3],
+ ["s12", ["Quanti buchi hai trovato?", "Scrivilo nei commenti."], 1.0]
+]}
