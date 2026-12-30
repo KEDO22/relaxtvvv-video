@@ -1,4 +1,28 @@
-{"titolo":"Perché le stelle tremolano e i pianeti no? ✨ #shorts",
-"descrizione":"La luce di una stella viaggia dritta per anni, poi negli ultimi chilometri attraversa aria calda e fredda che la piega di continuo. I pianeti, visti da qui, sono piccoli dischi: i loro tremolii si compensano quasi del tutto.\n\nStasera guarda il punto più luminoso del cielo: trema o resta fermo? Scrivi che cosa hai visto!",
-"fonti":["Physics FAQ, University of California Riverside (Why do stars twinkle?)","Scientific American (Why do stars twinkle?)","University of Wisconsin-Madison (Why do stars appear to twinkle in the night sky?)","NASA Goddard, Imagine the Universe (The nearest neighbor star)"],
-"tag":["scienza","stelle","astronomia","spazio","pianeti","atmosfera","curiosità scientifiche"]}
+{
+ "titolo": "Perché le stelle tremolano e i pianeti no? ✨ #shorts",
+ "descrizione": "La luce di una stella viaggia dritta per anni, poi negli ultimi chilometri attraversa aria calda e fredda che la piega di continuo. I pianeti, visti da qui, sono piccoli dischi: i loro tremolii si compensano quasi del tutto.\n\nMa se le stelle sono miliardi, perché la notte è buia? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Physics FAQ, University of California Riverside (Why do stars twinkle?)",
+  "Scientific American (Why do stars twinkle?)",
+  "University of Wisconsin-Madison (Why do stars appear to twinkle in the night sky?)",
+  "NASA Goddard, Imagine the Universe (The nearest neighbor star)"
+ ],
+ "tag": [
+  "scienza",
+  "stelle",
+  "astronomia",
+  "spazio",
+  "pianeti",
+  "atmosfera",
+  "curiosità scientifiche"
+ ],
+ "domanda_domani": {
+  "testo": "Ma se le stelle sono miliardi, perché la notte è buia?",
+  "id_previsto": "perche-la-notte-e-buia-con-miliardi-di-stelle",
+  "risposta_breve": "l'universo non è infinitamente vecchio: molta luce non è ancora arrivata",
+  "fonti": [
+   "Scientific American (https://www.scientificamerican.com/article/why-is-the-night-sky-dark/)",
+   "Penn State University, Astro 801 (https://courses.ems.psu.edu/astro801/content/l10_p2.html)"
+  ]
+ }
+}

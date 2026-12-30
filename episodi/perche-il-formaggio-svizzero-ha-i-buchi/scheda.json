@@ -1,4 +1,29 @@
-{"titolo":"Perché il formaggio svizzero ha i buchi? 🧀 #shorts",
-"descrizione":"I buchi dei formaggi tipo Emmental partono da minuscole briciole di fieno finite nel latte: l'aria chiusa nei loro canalini viene gonfiata dall'anidride carbonica prodotta dai batteri. Con il latte troppo pulito, i buchi diminuiscono.\n\nTu il formaggio lo preferisci con tanti buchi piccoli o con pochi buchi grandi?",
-"fonti":["Agroscope, Confederazione Svizzera (studio sulla formazione dei buchi, 2015)","Agrarforschung Schweiz (Capillary effect confirmed: why hay particles are key for eye formation in Emmentaler cheese)","Scientific American (Number and size of Swiss cheese holes can be programmed)","PubMed Central PMC11260913 (occhiatura e batteri nei formaggi di tipo svizzero)"],
-"tag":["scienza","formaggio","cucina","batteri","chimica","latte","curiosità scientifiche"]}
+{
+ "titolo": "Perché il formaggio svizzero ha i buchi? 🧀 #shorts",
+ "descrizione": "I buchi dei formaggi tipo Emmental partono da minuscole briciole di fieno finite nel latte: l'aria chiusa nei loro canalini viene gonfiata dall'anidride carbonica prodotta dai batteri. Con il latte troppo pulito, i buchi diminuiscono.\n\nE perché il pane diventa duro, ma i biscotti molli? Tu che dici? Scrivilo nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Agroscope, Confederazione Svizzera (studio sulla formazione dei buchi, 2015)",
+  "Agrarforschung Schweiz (Capillary effect confirmed: why hay particles are key for eye formation in Emmentaler cheese)",
+  "Scientific American (Number and size of Swiss cheese holes can be programmed)",
+  "PubMed Central PMC11260913 (occhiatura e batteri nei formaggi di tipo svizzero)"
+ ],
+ "tag": [
+  "scienza",
+  "formaggio",
+  "cucina",
+  "batteri",
+  "chimica",
+  "latte",
+  "curiosità scientifiche"
+ ],
+ "domanda_domani": {
+  "testo": "E perché il pane diventa duro, ma i biscotti molli?",
+  "id_previsto": "perche-il-pane-diventa-duro-e-i-biscotti-molli",
+  "risposta_breve": "amido che si riordina nel pane; zucchero che assorbe umidità nei biscotti",
+  "fonti": [
+   "Mètode, Universitat de València (https://metode.org/?p=67350)",
+   "BBC Science Focus (https://www.sciencefocus.com/science/why-do-biscuits-go-soft/)",
+   "America's Test Kitchen (https://www.americastestkitchen.com/how-tos/5512-the-science-of-staling)"
+  ]
+ }
+}

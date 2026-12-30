@@ -13,7 +13,7 @@ Pubblico: italiani 18-35, curiosi, non esperti. Una domanda di tutti i giorni, l
 - Frasi brevi, parole comuni, numeri scritti in lettere nel testo della voce.
 - La domanda per i commenti e la domanda di domani: a voce, a schermo e nella descrizione, identica. Mai "metti like".
 
-## Domanda di domani (chiesta da Valentin il 30/12/2026, dai video in uscita il 31/12)
+## Domanda di domani (chiesta da Valentin il 30/12/2026, dai video in uscita il 30/12)
 Ogni video finisce con una domanda a cui risponde il video del giorno dopo: serve a far commentare e iscrivere.
 - Esempio di chiusura: "E perche [domanda]? Scrivi la tua ipotesi. Domani, la risposta." A schermo la domanda in grande e, piu piccolo, "Iscriviti: domani la risposta". Cambia le parole da un video all'altro.
 - Abbinamento: il primo video del giorno risponde al primo del giorno prima, il secondo al secondo.

@@ -148,13 +148,12 @@ NR=61
 def densita(g):
     S=sacche(g);L=[raggio(W/2+(i-NR//2)*13,S,.62,1235) for i in range(NR)];x=np.array([p[-1][0] for p in L]);return S,L,float(np.exp(-((x-W/2)/38)**2).sum()/5.2)
 def s4(c,t,g,s):
-    t1=t_(4,1);fondo(c,(.0,.02,.05),(.06,.33,.34));h=g*1.5+(-1.6);S,L,D=densita(h);aria(c,S,g,.8);b=min(1,max(.12,(D-.35)/1.3))
+    t1=t_(4,1);fondo(c,(.0,.02,.05),(.06,.33,.34));h=g*1.5+(-10.6);S,L,D=densita(h);aria(c,S,g,.8);b=min(1,max(.12,(D-.35)/1.3))
     for P in L: via(c,[(P[0][0],600)]+P,4,LU,.62)
     terreno(c,1262)
     c.new_path();c.save();c.translate(W/2,1236);c.scale(1,.22);alone2(c,150,LU,b);c.restore();persona(c,W/2+26,1285,.8,1.35)
-    if t<t1-.05:
-        piu=b>.45;tit(c,'più luce' if piu else 'meno luce',330,130,LU if piu else (.55,.78,.82));tit(c,'attimo per attimo',440,64,FR)
-    else: tit(c,'ed ecco il tremolio',330,100,BR)
+    piu=b>.45;tit(c,'più luce' if piu else 'meno luce',330,130,LU if piu else (.55,.78,.82))
+    tit(c,'attimo per attimo' if t<t1+.35 else 'ecco il tremolio',440,68,FR if t<t1+.35 else BR)
     # come appare la stella in questo istante
     x=885;y=960;c.new_path();c.arc(x,y,128,0,7);rgba(c,(.0,.04,.07),.94);c.fill_preserve();c.set_line_width(8);rgba(c,WH,.9);c.stroke();c.save();c.new_path();c.arc(x,y,124,0,7);c.clip();q=34+44*b;alone(c,x,y,q*2.6,LU,.25+.6*b);dx,dy=8*rum(1,g),8*rum(2,g);c.new_path()
     for j in range(8): a=j*math.pi/4;r=q*(1.2 if j%2==0 else .62);c.line_to(x+dx+r*math.cos(a),y+dy+r*math.sin(a));c.line_to(x+dx+q*.26*math.cos(a+.39),y+dy+q*.26*math.sin(a+.39))
@@ -182,22 +181,23 @@ def s5(c,t,g,s):
     if t<t1-.05: tit(c,'Non un punto,',300,104);tit(c,'un dischetto',425,116,(1,.78,.48),ease((t-1.9)/.3))
     else: tit(c,'Tanti tremolii',300,104);tit(c,'si compensano',425,112,(1,.78,.48),ease((t-t1-.7)/.3))
     nota(c,'sotto: quanta luce arriva, istante per istante')
-def telescopio(c,x,y,s,an):
-    c.save();c.translate(x,y);c.rotate(an);c.scale(s,s)
-    for d in (-1,1):
-        c.rectangle(-14,d*70 if d>0 else -190,58,120);rgba(c,(.16,.42,.62));c.fill();c.set_line_width(4);rgba(c,(.6,.85,.95))
-        for q in range(5): yy=(70 if d>0 else -190)+q*30;c.move_to(-14,yy);c.line_to(44,yy)
-        c.move_to(15,d*40);c.line_to(15,d*190);c.stroke()
-    q=C.LinearGradient(0,-48,0,48);q.add_color_stop_rgb(0,.96,.98,.98);q.add_color_stop_rgb(1,.48,.58,.62);rr(c,-120,-48,215,96,12);c.set_source(q);c.fill();rr(c,85,-42,70,84,6);rgba(c,(.82,.88,.88));c.fill();c.new_path();c.save();c.translate(155,0);c.scale(.3,1);c.arc(0,0,42,0,7);c.restore();rgba(c,(.03,.08,.12));c.fill();c.rectangle(-60,-48,10,96);rgba(c,BR);c.fill();c.restore()
+PQ=[(-105,-95),(-88,-160),(-30,-200),(45,-196),(98,-145),(92,-75),(38,-25),(4,30),(2,92),(2,168)]
 def s6(c,t,g,s):
-    t1=t_(6,1);k=ease((t-t1+.1)/1.1);notte(c,1-k);stelline(c,g,k,y1=1000,a=1-.2*k,dy=160*(1-k))
-    stella(c,W/2,690,116+16*k,g,k)
-    if k<1:
-        # bordo della Terra con il velo sottile dell'aria
-        o=900*k;cx,cy,r=W/2,3010+o,1850;q=C.RadialGradient(cx,cy,r-10,cx,cy,r+46);q.add_color_stop_rgba(0,.45,.95,1,.95);q.add_color_stop_rgba(1,.3,.8,1,0);c.new_path();c.arc(cx,cy,r+46,0,7);c.set_source(q);c.fill();c.new_path();c.arc(cx,cy,r,0,7);q=C.LinearGradient(0,1160+o,0,1700+o);q.add_color_stop_rgb(0,.12,.48,.66);q.add_color_stop_rgb(1,.02,.14,.24);c.set_source(q);c.fill()
-        telescopio(c,235+12*t,985+o*.8-6*t,.82,-.75);targa(c,'aria',870,1130+o,40,(.7,1,1))
-    if k>0: campo(c,g,1250*(1-k))
-    if t<t1-.05: tit(c,'Dallo spazio',300,108);tit(c,'niente tremolio',425,100,FR,ease((t-.9)/.3))
-    else: tit(c,'È l\'aria',300,116,WH,k);tit(c,'che le fa ballare',425,96+4*rum(1,g),BR,ease((t-t1-.8)/.3))
+    """la domanda di domani: il cielo si riempie, eppure resta nero"""
+    t1=t_(6,1);notte(c,.25);n=int(60+330*ease(t/2.6))
+    for i in range(n):
+        x,y=R[i][0]*W,R[i][1]*1000;q=min(1,(t+.4)*3-i*.018+1) if i>60 else 1
+        b=.65+.35*rum(i,g,.6);c.new_path();c.arc(x,y,(2+3.6*R[i][2]**2)*pop(q),0,7);rgba(c,mix(LU,(FR if i%3 else BR),.35*R[i][4]),max(.1,b)*(.4+.6*R[i][3]));c.fill()
+    campo(c,g)
+    # costellazione a forma di punto interrogativo
+    X=lambda p:(W/2+p[0],700+p[1]*.95);k=(t-.5)/1.5*(len(PQ)-1)
+    c.set_line_width(5);c.set_line_cap(C.LINE_CAP_ROUND)
+    for i in range(len(PQ)-2):
+        u=min(1,max(0,k-i))
+        if u>0: (x,y),(p,q)=X(PQ[i]),X(PQ[i+1]);rgba(c,FR,.65);c.move_to(x,y);c.line_to(x+(p-x)*u,y+(q-y)*u);c.stroke()
+    for i,p in enumerate(PQ):
+        if k>i-.3: x,y=X(p);stella(c,x,y,30 if i<len(PQ)-1 else 42,g,.7,i)
+    tit(c,'Miliardi di stelle:',285,92);tit(c,'perché la notte è buia?',405,86,FR,ease((t-1.2)/.3))
+    a=ease((t-t1)/.3);targa(c,'Scrivi la tua ipotesi',W/2,985,58,LU,a);b=ease((t-t1-1.0)/.3);targa(c,'Iscriviti: domani la risposta',W/2,1095,48,(1,.70,.45),b)
 SC=[s0,s1,s2,s3,s4,s5,s6]
-FX=[('ding',.10+.23*k,.05,1320+180*(k%3)) for k in range(6)]+[('plop',f(0,1)+.5,.20),('ding',f(1,0)+.1,.06,990),('plop',f(1,1)+.05,.16)]+[('ding',T[2]['start']+.9+1.25*k,.05,660+90*k) for k in range(4)]+[('plop',T[3]['start']+1.3,.20),('plop',f(3,1)+.6,.16),('ding',f(3,1)+1.6,.05,740),('ding',f(4,1)+.3,.07,1180),('plop',T[5]['start']+.3,.18),('ding',f(5,1)+.8,.07,880),('ding',T[6]['start']+.9,.06,1320),('plop',f(6,1)+.1,.20)]+[('ding',f(6,1)+1.0+.23*k,.05,1320+180*(k%3)) for k in range(5)]
+FX=[('ding',.10+.23*k,.05,1320+180*(k%3)) for k in range(6)]+[('plop',f(0,1)+.5,.20),('ding',f(1,0)+.1,.06,990),('plop',f(1,1)+.05,.16)]+[('ding',T[2]['start']+.9+1.25*k,.05,660+90*k) for k in range(4)]+[('plop',T[3]['start']+1.3,.20),('plop',f(3,1)+.6,.16),('ding',f(3,1)+1.6,.05,740),('ding',f(4,1)+.3,.07,1180),('plop',T[5]['start']+.3,.18),('ding',f(5,1)+.8,.07,880)]+[('ding',T[6]['start']+.5+.17*k,.045,780+70*k) for k in range(9)]+[('plop',f(6,1),.20),('ding',f(6,1)+1.0,.08,1320)]

@@ -182,18 +182,46 @@ def fetta(c,x,y,w,h,B,fie,k=1):
 B1=[(70,-130,20),(-90,170,16)]
 B2=[(-95,-165,58),(75,-190,40),(60,-50,66),(-110,0,44),(-60,135,62),(95,110,46),(80,215,34),(-140,225,26)]
 def s6(c,t,g,s):
-    t1=t_(6,1);T2=s['end']-s['start'];fondo(c,(.66,.90,.82),(.36,.70,.63));z=ease((t-(T2-.75))/.7)
-    px,py=282,800;c.save()
-    if z>0: S=1+6*z;c.translate(px+(W/2-px)*z,py+(880-py)*z);c.scale(S,S);c.translate(-px,-py)
-    fetta(c,282,820,430,600,B1,False,ease((t+.3)/.8));fetta(c,798,820,430,600,B2,True,ease((t+.1)/1.3))
-    u=(t-t1-.35)/.7
-    if u>0:
-        e=min(1,u);buco(c,px,py,4*ease((t-t1-1.05)/.4));briciola(c,px,py-330*(1-e*e),24-14*z,-.45*e)
+    t1=t_(6,1);fondo(c,(.66,.90,.82),(.36,.70,.63))
+    fetta(c,282,820,430,600,B1,False,ease((t+.3)/.8));fetta(c,798,820,430,600,B2,True,ease((t+.1)/1.2))
+    targa(c,'latte pulitissimo',282,1190,44);targa(c,'con il fieno',798,1190,44,CA,1,FS)
+    tit(c,'Latte troppo pulito?',310,96);tit(c,'pochi buchi',430,112,RO,ease((t-t1)/.25));nota(c,'schema semplificato')
+PR,CR,DO=(.25,.12,.34),(.93,.66,.32),(.66,.36,.12)
+def pagnotta(c,x,y,g,u):
+    c.save();c.translate(x,y+4*u);c.new_path();c.move_to(-205,70);c.curve_to(-235,-70,-120,-140,0,-142);c.curve_to(120,-140,235,-70,205,70);c.curve_to(200,104,-200,104,-205,70);c.close_path()
+    q=C.LinearGradient(0,-142,0,100);q.add_color_stop_rgb(0,.90,.58,.24);q.add_color_stop_rgb(1,*DO);c.set_source(q);c.fill()
+    for d in (-105,-10,85):
+        c.new_path();c.move_to(d-34,8);c.curve_to(d-34,-50,d,-95,d+34,-112);c.curve_to(d+30,-60,d+10,-20,d-34,8);c.close_path();rgba(c,(1,.88,.62));c.fill()
     c.restore()
-    if z<.05:
-        targa(c,'latte pulitissimo',282,1190,44);targa(c,'con il fieno',798,1190,44,CA,1,FS)
-        if t<t1-.05: tit(c,'Latte troppo pulito?',310,96);tit(c,'pochi buchi',430,112,RO,ease((t-1.3)/.3))
-        else: tit(c,'Mancano',310,112);tit(c,'le briciole',430,116,RO,ease((t-t1-.3)/.3))
-        nota(c,'schema semplificato')
-SC=[s0,s1,s2,s3,s4,s5,s6]
-FX=[('plop',.10,.26)]+[('plop',.6+.22*k,.09) for k in range(5)]+[('plop',f(0,1)-.02,.20)]+[('plop',T[1]['start']+.2+.13*k,.10) for k in range(11)]+[('ding',f(2,0)+1.0,.05,780),('plop',f(2,1)-.05,.20),('ding',f(2,1)+1.0,.07,1180)]+[('plop',T[3]['start']+.3+.33*k,.07) for k in range(6)]+[('plop',f(3,1)+.4,.20),('ding',f(3,1)+1.3,.06,880)]+[('ding',T[4]['start']+.25+.5*k,.045,620+60*k) for k in range(7)]+[('ding',T[5]['start']+.1,.07,990),('plop',f(5,1),.22),('ding',f(5,1)+.5,.07,1320),('plop',T[6]['start']+.2,.14),('plop',f(6,1)+1.05,.20)]
+def cucchiaio(c,x,y,an):
+    c.save();c.translate(x,y);c.rotate(an);c.set_line_cap(C.LINE_CAP_ROUND);c.set_line_width(20);rgba(c,(.80,.84,.90));c.move_to(0,0);c.line_to(-175,0);c.stroke();c.save();c.translate(-205,0);c.scale(1.35,1);c.new_path();c.arc(0,0,36,0,7);c.restore();q=C.LinearGradient(0,-36,0,36);q.add_color_stop_rgb(0,.95,.97,1);q.add_color_stop_rgb(1,.62,.68,.76);c.set_source(q);c.fill();c.restore()
+def biscotto(c,x,y,k):
+    """appoggiato sul bordo della tazza: la parte che sporge si piega"""
+    n=30;L=330;P=[];a=0;px,py=x,y
+    for i in range(n+1):
+        P.append((px,py,a));u=i/n;a+=(1.55*k/ n*2.1) if u>.36 else 0;px+=L/n*math.cos(a);py+=L/n*math.sin(a)
+    h=30
+    for col,e in ((DO,h+6),(CR,h)):
+        c.new_path()
+        for q,w,b in P: c.line_to(q+e*math.sin(b),w-e*math.cos(b))
+        for q,w,b in P[::-1]: c.line_to(q-e*math.sin(b),w+e*math.cos(b))
+        c.close_path();c.set_line_join(C.LINE_JOIN_ROUND);c.set_line_width(14);rgba(c,col);c.fill_preserve();c.stroke()
+    for i in range(3,n,5):
+        q,w,b=P[i];d=12 if i%2 else -11;c.new_path();c.arc(q-d*math.sin(b),w+d*math.cos(b),9,0,7);rgba(c,(.34,.16,.07));c.fill()
+def tazza(c,x,y):
+    c.set_line_width(26);rgba(c,(.20,.62,.62));c.new_path();c.arc(x-120,y+95,58,0,7);c.stroke();c.new_path();c.move_to(x-125,y);c.line_to(x+90,y);c.line_to(x+72,y+190);c.curve_to(x+60,y+214,x-95,y+214,x-107,y+190);c.close_path();q=C.LinearGradient(x-125,0,x+90,0);q.add_color_stop_rgb(0,.45,.86,.82);q.add_color_stop_rgb(1,.20,.62,.62);c.set_source(q);c.fill()
+def s7(c,t,g,s):
+    """la domanda di domani: pane duro, biscotti molli"""
+    t1=t_(7,1);fondo(c,(.42,.22,.52),PR);c.rectangle(0,1000,W,1000);rgba(c,(.17,.07,.24));c.fill();c.rectangle(0,1000,W,12);rgba(c,(.60,.38,.70));c.fill()
+    ph=(t+.15)%.85;hit=max(0,1-ph/.18);pagnotta(c,290,898,g,hit)
+    # il cucchiaio batte sulla crosta all'inizio di ogni ciclo
+    cucchiaio(c,520,640,-.50+.42*min(1,1-hit)*(1-ease((ph-.55)/.30)))
+    for d in range(4):
+        a=-2.35+d*.42;r=60+190*(ph/.5)
+        if ph<.4: c.set_line_width(9);c.set_line_cap(C.LINE_CAP_ROUND);rgba(c,GI,1-ph/.4);c.move_to(325+(r)*math.cos(a),748+(r)*math.sin(a)*.7);c.line_to(325+(r+34)*math.cos(a),748+(r+34)*math.sin(a)*.7);c.stroke()
+    tazza(c,735,790);biscotto(c,640,756,ease((t-.7)/2.0)*(1+.04*math.sin(g*5)))
+    sc=(.14,.05,.20);tit(c,'Pane duro,',290,104,GI,1,sc);tit(c,'biscotti molli: perché?',410,84,CA,ease((t-1.4)/.3),sc)
+    targa(c,'duro',290,1075,48,CA,1,DO);targa(c,'molle',800,1075,48,CA,ease((t-1.4)/.3),(.13,.48,.50))
+    a=ease((t-t1)/.3);targa(c,'Tu che dici?',W/2,1185,58,MA,a,GI);targa(c,'Iscriviti: domani la risposta',W/2,1290,48,CA,ease((t-t1-.75)/.3),RO)
+SC=[s0,s1,s2,s3,s4,s5,s6,s7]
+FX=[('plop',.10,.26)]+[('plop',.6+.22*k,.09) for k in range(5)]+[('plop',f(0,1)-.02,.20)]+[('plop',T[1]['start']+.2+.13*k,.10) for k in range(11)]+[('ding',f(2,0)+1.0,.05,780),('plop',f(2,1)-.05,.20),('ding',f(2,1)+1.0,.07,1180)]+[('plop',T[3]['start']+.3+.33*k,.07) for k in range(6)]+[('plop',f(3,1)+.4,.20),('ding',f(3,1)+1.3,.06,880)]+[('ding',T[4]['start']+.25+.5*k,.045,620+60*k) for k in range(7)]+[('ding',T[5]['start']+.1,.07,990),('plop',f(5,1),.22),('ding',f(5,1)+.5,.07,1320),('plop',T[6]['start']+.2,.14),('plop',f(6,1),.18)]+[('plop',T[7]['start']+.70+.85*k,.22) for k in range(3)]+[('ding',f(7,1),.07,880),('ding',f(7,1)+.75,.08,1320)]
