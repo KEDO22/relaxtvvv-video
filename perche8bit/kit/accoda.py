@@ -8,6 +8,8 @@ s = json.load(open(EP + '/scheda.json', encoding='utf-8')); f = EP + '/_lavoro/f
 assert re.fullmatch(r'[a-z0-9-]{5,80}', ID), 'id non valido'; assert all(x['id'] != ID for x in C), 'episodio gia in coda'
 for k in ('titolo', 'descrizione', 'inglese', 'fonti', 'tag', 'filone'): assert s.get(k), f'manca {k} in scheda.json'
 assert 10 <= len(s['titolo']) <= 90 and 10 <= len(s['inglese']['titolo']) <= 90 and len(s['fonti']) >= 2 and 4 <= len(s['tag']) <= 12 and len(s['descrizione']) > 80 and len(s['inglese']['descrizione']) > 60, 'scheda incompleta'
+assert s['filone'] in ('dentro', 'sotto', 'intorno'), 'filone: dentro, sotto o intorno (il filo del canale, vedi TEMI.md)'
+if not lungo: u = [x for x in C if x.get('formato') == 'corto']; assert not u or u[-1].get('filone') != s['filone'], 'stesso filone dello Short precedente: cambia'
 assert not re.search(r'[<>]', json.dumps(s, ensure_ascii=False)), 'YouTube non accetta < e >'
 p = json.loads(subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', f], capture_output=True, text=True, check=True).stdout); v = [x for x in p['streams'] if x['codec_type'] == 'video'][0]; a = [x for x in p['streams'] if x['codec_type'] == 'audio']; d = float(p['format']['duration']); mb = int(p['format']['size']) / 2 ** 20
 if lungo: assert (v['width'], v['height']) == (1920, 1080) and a and 480 <= d <= 720 and mb < 44, f'fuori regola: {d:.0f} s, {mb:.0f} MB (servono 8-12 minuti, meno di 44 MB)'; assert os.path.getsize(EP + '/_lavoro/miniatura.png') < 2e6

@@ -1,68 +1,71 @@
-# Temi di Perché 8bit
+# Temi di Perché 8bit: DENTRO, SOTTO, INTORNO
 
-Filoni approvati da Valentin il 30/12/2026. Gli Short vanno MISTI: mai due di fila dello stesso filone, e in 6 Short di fila almeno 5 filoni diversi. Quando un tema esce, segnalo qui con [fatto] e la data. Quando la lista di un filone scende sotto 3 temi liberi, aggiungine di nuovi dello stesso tipo.
+**Regola di Valentin (30/12/2026): ogni video deve restare nel filo del canale.** Il canale fa vedere cosa c'è dentro, sotto o intorno (e dietro) alle cose del mondo che tutti vedono e nessuno si chiede. Niente temi che non c'entrano.
 
-## 1. Cosa c'è sotto o dentro
+Prova da superare prima di scegliere un tema: "Posso tagliarlo a metà, scendere sotto o girarci intorno, e far vedere qualcosa che di solito non si vede?" Se la risposta è no, il tema è fuori.
+- Dentro: si apre o si taglia una cosa e si guarda come è fatta e cosa succede.
+- Sotto: si scende, strato dopo strato.
+- Intorno (e dietro): quello che circonda una cosa o le sta alle spalle, e non si nota.
+
+Fuori dal canale: truffe, consigli generici, notizie, storie senza niente da vedere dentro. Un argomento di auto, animali o suono va bene solo se diventa una vista da dentro o da sotto (esempio: non "come si frena", ma "cosa succede dentro i freni").
+
+Gli Short alternano i tre filoni: mai due di fila uguali. Quando un tema esce scrivi [fatto] e la data. Quando un filone scende sotto 4 temi liberi, aggiungine altri che superano la prova.
+
+## Prossimi, in quest'ordine
+1. Short, lunedì 4 gennaio: SOTTO, come fa un tunnel sotto il mare a non allagarsi?
+2. Short, mercoledì 6 gennaio: DENTRO, dove finisce lo scalino della scala mobile?
+3. Short, venerdì 8 gennaio: INTORNO, a cosa servono le palle arancioni sui cavi elettrici?
+4. Lungo, domenica 10 gennaio: SOTTO, dal pavimento di casa tua al centro della Terra
+Se i fatti di un tema non reggono, passa a un altro dello stesso filone.
+
+## SOTTO
 - [fatto 30/12/2026] Sotto Venezia c'è una foresta
 - [fatto 31/12/2026, lungo] Cosa c'è sotto l'Italia: Venezia, Pisa, Napoli, Roma
-- Come fa un tunnel sotto il mare a non allagarsi?
-- Dove finisce l'acqua quando tiri lo sciacquone?
-- Cosa c'è dentro un distributore di bibite
-- Cosa succede alla valigia dopo che la lasci al check-in
-- Come fa la scala mobile a non finire mai
-
-## 2. Animali contro di te
-- [fatto 01/01/2027] Un topo entra da un buco largo come una matita
-- Perché non riesci mai a prendere la mosca?
-- Il balcone a prova di gatto
-- Perché il piccione non ha paura di te
-- Come fa la zanzara a trovarti al buio
-- Come fa una formica a dire alle altre dov'è lo zucchero
-
-## 3. Le vedi sempre e non te lo chiedi
-- Perché il finestrino dell'aereo ha un buchino?
-- Perché certi camion viaggiano con le ruote alzate?
-- A cosa servono le palle arancioni sui cavi elettrici?
+- Dove finisce l'acqua quando tiri lo sciacquone? (i tubi sotto la città)
+- Cosa c'è sotto una strada: tubi, cavi, strati
+- Sotto un grattacielo: quanto scendono le fondamenta
+- Sotto il Polo Nord non c'è terra
+- Perché sotto i binari ci sono i sassi
+- Sotto il mare passano i cavi di internet
+- Un'isola galleggia? Cosa c'è sotto
 - Perché le navi sono rosse sotto?
-- Perché i tombini sono rotondi
-- Perché la penna ha il buco nel tappo
-- A cosa serve la tasca piccola dei jeans
+- Sotto la gomma dell'auto quando piove
+- Cosa c'è sotto il ghiaccio di una pista di pattinaggio
+- Sotto il prato di uno stadio
 
-## 4. E se succede a te?
-- Puoi aprire il portellone di un aereo in volo?
-- Se si spengono tutti i motori, l'aereo cade?
-- Perché non devi mai buttare acqua sull'olio che brucia
-- La corrente ti porta al largo: l'errore è nuotare verso riva
-- In quanto tempo brucia una stanza?
-- La prima cosa da guardare quando entri in un locale (senza nominare fatti di cronaca)
-- L'ascensore può cadere davvero?
+## DENTRO
+- [fatto 01/01/2027] Dentro i muri di casa: il topo e il buco largo come una matita
+- Perché il finestrino dell'aereo ha un buchino? (i vetri visti da dentro)
+- Dentro il portellone di un aereo: perché in volo non si apre
+- Dentro un distributore di bibite: come sa che moneta hai messo
+- Cosa succede alla valigia dopo che la lasci al check-in
+- Dentro un ascensore: cosa lo ferma se si rompe un cavo
+- Dentro una serratura: come fa a riconoscere la tua chiave
+- Dentro un formicaio
+- Dentro un vulcano prima che si svegli
+- Dentro una nuvola: quanto pesa
+- Dentro i freni quando inchiodi
+- Dentro una piramide
+- Dentro un estintore
+- Cosa succede dentro una cassa quando il microfono fischia
 
-## 5. In auto
-- Freni e devi schivare: con l'ABS tieni premuto a fondo e sterzi
-- Perché non devi mai mettere i piedi sul cruscotto
-- Guardi il telefono 2 secondi a 130 all'ora: quanti metri hai fatto?
-- Perché l'auto scivola sull'acqua (aquaplaning)
-- Perché le strade hanno la gobba in mezzo
+## INTORNO (e dietro)
+- Perché certi camion viaggiano con le ruote alzate?
+- Cosa gira intorno alla Terra sopra la tua testa
+- La scia bianca intorno all'aereo
+- Cosa c'è dietro lo schermo del cinema
+- Cosa c'è dietro una diga
+- Dietro uno specchio
+- Come fa un faro a stare in piedi con il mare intorno
+- L'aria intorno a una palla che curva
+- Perché intorno agli alberi in città c'è una griglia
 
-## 6. Truffe (solo come riconoscerle e difendersi, mai come si fanno)
-- "Mamma, ho avuto un incidente", ma la voce è clonata
-- Ti chiama la banca, dal numero vero. Non è la banca
-- Il telefono perde il segnale e ti svuotano il conto
-- Il QR falso sul parcometro
-- Il pacco che non hai mai ordinato
-
-## 7. Suono
-- Perché odi la tua voce registrata?
-- Perché il microfono fischia?
-- Perché la sirena cambia suono quando ti supera?
-- Perché senti i bassi nella pancia
-
-## Video lunghi (domenica): 4-6 storie dello stesso mondo, una dietro l'altra
-- Dentro un aereo: sei cose che vedi e non ti chiedi mai
-- Gli animali che vivono in casa tua e come ci sono entrati
-- Il viaggio dell'acqua: dal rubinetto al mare
-- Le truffe al telefono, viste da dentro
+## Video lunghi (domenica): un viaggio dentro, sotto o intorno a un posto, 4-6 tappe
 - Cosa c'è sotto l'Italia, parte due (città chieste nei commenti, se ce ne sono)
-- Un'auto a 130 all'ora: cosa succede in un secondo
-- Dentro un supermercato: perché ogni cosa sta dove sta
-- Come funziona un aeroporto, dal parcheggio al decollo
+- Sotto una grande città, strato per strato
+- Dentro un aeroporto: il viaggio della tua valigia
+- Dentro una montagna: gallerie, grotte, miniere
+- Sotto il mare: tunnel, cavi, relitti e abissi
+- Dentro una nave gigante
+- Dentro un aereo: sei cose che vedi e non ti chiedi mai
+- Intorno alla Terra: dal tetto di casa allo spazio

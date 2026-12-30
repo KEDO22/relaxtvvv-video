@@ -1,12 +1,13 @@
 # Perché 8bit: come si produce un video
 
-Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Curiosità di tutti i giorni in pixel art, con voce italiana. Pubblico: chiunque, non esperti. Questo progetto è separato da tutto il resto: si lavora SOLO dentro `perche8bit/`. Il resto dell'archivio non lo riguarda: non leggerlo, non usarlo, non modificarlo.
+Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Fa vedere cosa c'è **dentro, sotto e intorno** alle cose del mondo, in pixel art, con voce italiana. È il filo del canale (è scritto nella copertina) e ogni video deve rispettarlo: la prova da superare è in TEMI.md. Pubblico: chiunque, non esperti. Questo progetto è separato da tutto il resto: si lavora SOLO dentro `perche8bit/`. Il resto dell'archivio non lo riguarda: non leggerlo, non usarlo, non modificarlo.
 
 Uscite: Short lunedì, mercoledì, venerdì 18:30; video lungo domenica 14:00. Uno script Google legge `perche8bit/coda.json` ogni 15 minuti e pubblica all'orario scritto. Quindi mettere in coda = pubblicare.
 
 ## Racconto
 **Short (45-75 secondi, 10-13 scene, 120-160 parole)**
 1. Primo fotogramma: un'immagine strana già in movimento, che si capisce senza audio. La prima frase incuriosisce in meno di 3 secondi. Niente saluti, niente logo.
+   Il viaggio dentro, sotto o intorno deve vedersi: almeno una scena chiave in sezione (la cosa tagliata a metà, gli strati, i raggi X).
 2. Subito la posta in gioco: perché riguarda chi guarda.
 3. Un passaggio per scena, con la cosa che SUCCEDE davanti agli occhi. Cambio di scena ogni 3-6 secondi, almeno una gag visiva e un colpo di scena a metà.
 4. Un numero concreto e verificato.
@@ -48,6 +49,6 @@ YouTube toglie i guadagni ai video che sembrano fatti in serie. Quindi ogni vide
 7. `python3 kit/accoda.py episodi/ID`: controlla tutto e sceglie il giorno. Non aggirare i suoi controlli.
 8. Segna il tema in TEMI.md. Commit e push su main, solo file dentro `perche8bit/`. Verifica che `coda.json` e il video rispondano su raw.githubusercontent.com.
 
-Titolo: 40-80 caratteri, dice la cosa strana e non la risposta; lo Short finisce con #shorts. Sempre anche titolo e descrizione in inglese naturale: YouTube doppia da solo in inglese.
+Titolo: 40-80 caratteri, dice la cosa strana e non la risposta, e fa capire che si guarda dentro, sotto o intorno; lo Short finisce con #shorts. Sempre anche titolo e descrizione in inglese naturale: YouTube doppia da solo in inglese.
 
 L'archivio è pubblico: mai chiavi, password o dati personali.
