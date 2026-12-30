@@ -5,8 +5,7 @@ Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Fa vedere cosa c'è *
 ## La base, sempre uguale (decisa da Valentin il 30/12/2026)
 - **Tutto in 8 bit:** disegni, scritte e musica in stile vecchio videogioco, fatti con gli strumenti di `kit/`. Mai foto, video veri o altri stili.
 - **Voce italiana** che racconta, scritte a schermo a tempo con la voce, musichetta bassa sotto. L'inglese lo aggiunge YouTube da solo.
-- **Dentro, sotto, intorno:** ogni video fa vedere cosa c'è dentro, sotto o intorno a una cosa del mondo. Mai temi che non c'entrano.
-- **Format fisso "Cosa c'è sotto [città]":** ogni settimana uno Short su una città, con il terreno tagliato e mostrato strato per strato, e un video lungo ogni due con più città. Regole e lista in TEMI.md.
+- **Un solo format, "Cosa c'è sotto, dentro, intorno a...?":** ogni video è una puntata, su qualunque cosa del mondo (città, monumenti, laghi, edifici, mezzi, oggetti). Titolo, racconto e rotazione sono in TEMI.md. Mai temi fuori dal format.
 
 Uscite: Short lunedì, mercoledì, venerdì 18:30; video lungo domenica 14:00. Uno script Google legge `perche8bit/coda.json` ogni 15 minuti e pubblica all'orario scritto. Quindi mettere in coda = pubblicare.
 
@@ -55,6 +54,6 @@ YouTube toglie i guadagni ai video che sembrano fatti in serie. Quindi ogni vide
 7. `python3 kit/accoda.py episodi/ID`: controlla tutto e sceglie il giorno. Non aggirare i suoi controlli.
 8. Segna il tema in TEMI.md. Commit e push su main, solo file dentro `perche8bit/`. Verifica che `coda.json` e il video rispondano su raw.githubusercontent.com.
 
-Titolo: 40-80 caratteri, dice la cosa strana e non la risposta, e fa capire che si guarda dentro, sotto o intorno; lo Short finisce con #shorts. Sempre anche titolo e descrizione in inglese naturale: YouTube doppia da solo in inglese.
+Titolo: 25-80 caratteri, comincia con "Cosa c'è sotto/dentro/intorno a ...?" e non svela la risposta; lo Short finisce con #shorts. Sempre anche titolo e descrizione in inglese naturale: YouTube doppia da solo in inglese.
 
 L'archivio è pubblico: mai chiavi, password o dati personali.
