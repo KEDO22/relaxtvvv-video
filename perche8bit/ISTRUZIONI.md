@@ -31,7 +31,7 @@ YouTube toglie i guadagni ai video che sembrano fatti in serie. Quindi ogni vide
 
 ## Voce
 - Azione Zapier "Generate Audio" di Google AI Studio (Gemini): modello `gemini-3.8-flash-tts`, voce `Sulafat`, apiVersion `v1beta`. In "prompt" SOLO il testo di `_lavoro/parteN.txt`, identico.
-- Una richiesta per lo Short, una per ogni parte del video lungo (di solito 3). Al massimo 1 nuovo tentativo in tutto. Limiti gratuiti: Gemini circa 10 richieste al giorno e 3 al minuto; Zapier 100 operazioni al mese. Questo canale deve usarne al massimo 35 al mese.
+- Una richiesta per lo Short, una per ogni parte del video lungo (di solito 3). Al massimo 1 nuovo tentativo in tutto. Limiti gratuiti: Gemini circa 10 richieste al giorno e 3 al minuto; Zapier 100 operazioni al mese. Questo canale deve usarne al massimo 35 al mese. Prima di generare la voce guarda quante operazioni restano (strumento Zapier show_task_usage_info): se sono meno di 20, avvisa Valentin nella prima riga del messaggio finale.
 - Scarica il wav dal link in "url" con curl.
 - Se la voce non si può generare: NON usare altre voci, NON mettere in coda, NON attivare niente a pagamento. Avvisa Valentin.
 
