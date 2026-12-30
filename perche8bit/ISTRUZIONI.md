@@ -2,6 +2,11 @@
 
 Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Fa vedere cosa c'è **dentro, sotto e intorno** alle cose del mondo, in pixel art, con voce italiana. È il filo del canale (è scritto nella copertina) e ogni video deve rispettarlo: la prova da superare è in TEMI.md. Pubblico: chiunque, non esperti. Questo progetto è separato da tutto il resto: si lavora SOLO dentro `perche8bit/`. Il resto dell'archivio non lo riguarda: non leggerlo, non usarlo, non modificarlo.
 
+## La base, sempre uguale (decisa da Valentin il 30/12/2026)
+- **Tutto in 8 bit:** disegni, scritte e musica in stile vecchio videogioco, fatti con gli strumenti di `kit/`. Mai foto, video veri o altri stili.
+- **Voce italiana** che racconta, scritte a schermo a tempo con la voce, musichetta bassa sotto. L'inglese lo aggiunge YouTube da solo.
+- **Dentro, sotto, intorno:** ogni video fa vedere cosa c'è dentro, sotto o intorno a una cosa del mondo. Mai temi che non c'entrano.
+
 Uscite: Short lunedì, mercoledì, venerdì 18:30; video lungo domenica 14:00. Uno script Google legge `perche8bit/coda.json` ogni 15 minuti e pubblica all'orario scritto. Quindi mettere in coda = pubblicare.
 
 ## Racconto
