@@ -1,0 +1,29 @@
+{
+ "titolo": "Perché la notte è buia con miliardi di stelle? 🌌 #shorts",
+ "descrizione": "In un universo infinito, eterno e pieno di stelle, ogni punto del cielo sarebbe luminoso: è il paradosso di Olbers. La notte è buia soprattutto perché l'universo ha un'età: la luce più lontana non ha ancora avuto il tempo di arrivare.\n\nLa velocità di rotazione dipende da dove sei: circa 1.670 km/h all'equatore, meno in Italia, quasi zero ai poli.\n\nE se la Terra gira a oltre mille chilometri all'ora, perché non ce ne accorgiamo? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Scientific American (Why is the night sky dark?)",
+  "Penn State University, Astro 801 (Olbers' Paradox)",
+  "Big Think, Starts With A Bang (Why is the sky dark at night?)",
+  "Caltech IPAC, Cool Cosmos (Why don't we feel Earth move?)"
+ ],
+ "tag": [
+  "scienza",
+  "notte",
+  "stelle",
+  "universo",
+  "astronomia",
+  "spazio",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-le-stelle-tremolano-e-i-pianeti-no",
+ "domanda_domani": {
+  "testo": "E se la Terra gira a oltre mille chilometri all'ora, perché non ce ne accorgiamo?",
+  "id_previsto": "perche-non-sentiamo-la-terra-girare",
+  "risposta_breve": "velocità costante: sentiamo solo i cambi di velocità, e qui sono minimi",
+  "fonti": [
+   "Caltech IPAC, Cool Cosmos (https://coolcosmos.ipac.caltech.edu/ask/60-Why-don-t-we-feel-Earth-move-)",
+   "University of Texas at Arlington (https://www.uta.edu/news/news-releases/2025/09/22/why-cant-we-feel-the-earth-moving)"
+  ]
+ }
+}

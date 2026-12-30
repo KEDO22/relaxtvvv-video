@@ -1,0 +1,29 @@
+{
+ "titolo": "Perché il pane diventa duro e i biscotti molli? 🍞 #shorts",
+ "descrizione": "Il pane raffermo non è solo pane secco: il suo amido si riordina in cristalli e la mollica si irrigidisce, in frigo ancora più in fretta. In molti biscotti, invece, lo zucchero cattura l'umidità dell'aria e li ammorbidisce.\n\nE perché la pioggia ha un profumo, se l'acqua non ha odore? Dicci la tua nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "BBC Science Focus (Why does bread go stale?)",
+  "BBC Science Focus (Why do biscuits go soft?)",
+  "IUFoST, International Union of Food Science and Technology (The Complexities of Bread Staling)",
+  "America's Test Kitchen (The Science of Staling)"
+ ],
+ "tag": [
+  "scienza",
+  "pane",
+  "biscotti",
+  "cucina",
+  "chimica",
+  "amido",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-il-formaggio-svizzero-ha-i-buchi",
+ "domanda_domani": {
+  "testo": "E perché la pioggia ha un profumo, se l'acqua non ha odore?",
+  "id_previsto": "perche-la-pioggia-ha-un-profumo",
+  "risposta_breve": "le gocce lanciano in aria oli delle piante e geosmina dei batteri del suolo",
+  "fonti": [
+   "MIT, Mechanical Engineering (https://meche.mit.edu/node/330)",
+   "University of Florida IFAS (https://blogs.ifas.ufl.edu/escambiaco/2023/08/02/weekly)"
+  ]
+ }
+}
