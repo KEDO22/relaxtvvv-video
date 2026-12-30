@@ -6,6 +6,7 @@ Canale YouTube @perche.8bit (ID UC_BOISHxW15vcMdZy7ArihQ). Fa vedere cosa c'è *
 - **Tutto in 8 bit:** disegni, scritte e musica in stile vecchio videogioco, fatti con gli strumenti di `kit/`. Mai foto, video veri o altri stili.
 - **Voce italiana** che racconta, scritte a schermo a tempo con la voce, musichetta bassa sotto. L'inglese lo aggiunge YouTube da solo.
 - **Dentro, sotto, intorno:** ogni video fa vedere cosa c'è dentro, sotto o intorno a una cosa del mondo. Mai temi che non c'entrano.
+- **Format fisso "Cosa c'è sotto [città]":** ogni settimana uno Short su una città, con il terreno tagliato e mostrato strato per strato, e un video lungo ogni due con più città. Regole e lista in TEMI.md.
 
 Uscite: Short lunedì, mercoledì, venerdì 18:30; video lungo domenica 14:00. Uno script Google legge `perche8bit/coda.json` ogni 15 minuti e pubblica all'orario scritto. Quindi mettere in coda = pubblicare.
 
