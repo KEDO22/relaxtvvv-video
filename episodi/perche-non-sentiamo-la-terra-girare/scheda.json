@@ -1,0 +1,27 @@
+{
+ "titolo": "Perché non sentiamo la Terra girare? 🌍 #shorts",
+ "descrizione": "In Italia la rotazione della Terra ci porta in giro a circa 1.200 km/h, ma a velocità quasi costante e insieme all'aria. Il nostro corpo sente i cambi di velocità e di direzione, e qui sono minimi: all'equatore, dove l'effetto è più forte, la rotazione toglie circa lo 0,3% del peso.\n\nE perché il metallo sembra più freddo del legno, se hanno la stessa temperatura? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "University of Texas at Arlington (Why can't we feel the Earth moving?)",
+  "Live Science (Why don't we feel Earth spinning?)"
+ ],
+ "tag": [
+  "scienza",
+  "terra",
+  "rotazione",
+  "fisica",
+  "spazio",
+  "velocità",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-la-notte-e-buia-con-miliardi-di-stelle",
+ "domanda_domani": {
+  "testo": "E perché il metallo sembra più freddo del legno, se hanno la stessa temperatura?",
+  "id_previsto": "perche-il-metallo-sembra-piu-freddo-del-legno",
+  "risposta_breve": "il metallo porta via il calore della mano più in fretta",
+  "fonti": [
+   "University of Illinois, Physics Van (https://van.physics.illinois.edu/ask/listing/1829)",
+   "HyperPhysics, Georgia State University (https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html)"
+  ]
+ }
+}

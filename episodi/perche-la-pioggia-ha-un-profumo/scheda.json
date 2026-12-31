@@ -1,0 +1,30 @@
+{
+ "titolo": "Perché la pioggia ha un profumo? 🌧️ #shorts",
+ "descrizione": "L'acqua piovana non ha odore: il profumo viene dal terreno, dove si raccolgono oli delle piante e geosmina, una sostanza prodotta dai batteri del suolo. Secondo ricercatori del MIT, le gocce intrappolano bollicine d'aria che scoppiano e lanciano in aria minuscoli spruzzi.\n\nE perché i fenicotteri sono rosa, se nascono grigi? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "MIT News (Rainfall can release aerosols, 2015)",
+  "John Innes Centre (Meet the molecules: geosmin)",
+  "Microbiology Society (The smell of the soil)",
+  "The Conversation, Texas A&M University (Why you can smell rain)",
+  "Scientific American (Storm scents: you can smell oncoming summer rain)"
+ ],
+ "tag": [
+  "scienza",
+  "pioggia",
+  "profumo",
+  "chimica",
+  "natura",
+  "batteri",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-il-pane-diventa-duro-e-i-biscotti-molli",
+ "domanda_domani": {
+  "testo": "E perché i fenicotteri sono rosa, se nascono grigi?",
+  "id_previsto": "perche-i-fenicotteri-sono-rosa",
+  "risposta_breve": "pigmenti (carotenoidi) di alghe e piccoli crostacei che mangiano",
+  "fonti": [
+   "Smithsonian National Zoo (https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts)",
+   "BBC Science Focus (https://www.sciencefocus.com/nature/why-are-flamingos-pink/)"
+  ]
+ }
+}
