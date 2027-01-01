@@ -72,6 +72,34 @@
   "quando": "2027-01-01T18:30:00+01:00"
  },
  {
+  "id": "dentro-sanita-lombarda",
+  "formato": "lungo",
+  "filone": "dentro",
+  "file": "video/dentro-sanita-lombarda.mp4",
+  "miniatura": "video/dentro-sanita-lombarda.png",
+  "titolo": "Cosa c'è dentro la sanità lombarda? Un giorno con un'ambulanza 🚑",
+  "descrizione": "Un giorno a bordo della Sette, un'ambulanza di base. Cosa succede quando chiami il 112, perché un'ambulanza resta ferma per ore, quando la guardia medica è obbligata a venire a casa e cosa succede quando la mappa resta vuota.\n\n0:00 Ore sette\n0:25 Cosa succede quando chiami il 112\n2:00 La casa di riposo\n3:22 In coda al pronto soccorso\n4:08 La guardia medica: quando deve venire a casa\n6:14 La mappa vuota\n7:08 Di chi è la colpa, e cosa si può fare\n\nLa giornata, le persone e la mappa sono inventate e semplificate. I numeri sono veri, e vengono dalle fonti qui sotto.\n\nAlcune precisazioni:\n- La frase sulle case di riposo è una testimonianza anonima di chi vive queste chiamate. Non è una statistica e non riguarda una struttura in particolare. Un conteggio pubblico non l'abbiamo trovato.\n- Codice bianco o verde non vuol dire chiamata sbagliata. Il 69 per cento riguarda l'area di Milano, da maggio a dicembre 2024, dopo l'arrivo dell'equipaggio.\n- La guardia medica può valutare anche per telefono. Secondo la Cassazione, rifiutare senza motivo una visita che serve davvero può essere reato (articolo 328 del codice penale). Il caso dell'albergo è la sentenza 34535 del 2019.\n- Il dato dell'uno per cento di visite a casa riguarda quattro centrali, da ottobre a dicembre 2024.\n- Le chiamate al 116117 nel 2026 sono 1,69 milioni, con 1,14 milioni di risposte (dati fino al 27 dicembre).\n\nIn emergenza, o nel dubbio, chiama sempre il 112. Per le cure non urgenti in Lombardia c'è il 116117.\n\nE dalle tue parti, come va? Raccontalo nei commenti, senza nomi di persone o strutture.\n\nFonti: AREU Lombardia, dati di attività 2024 (Forum Risk Management 2025) e Carta dei servizi; L'infermiere, rivista FNOPI, i codici non urgenti a Milano (2025); Lombardia Notizie, accessi e chiamate al 116117 (dicembre 2026); Simeu, attese di ricovero nei pronto soccorso (novembre 2026); FNOMCeO, Cassazione penale 34535 del 2019; La Legge per Tutti, Cassazione 8377 del 2020; Ordine dei Medici di Terni, guida alla continuità assistenziale; Il Post e Lo Spiffero su dati del Servizio sanitario nazionale, guardie mediche per abitante (2021); ASST Pavia, trasfusioni nelle RSA; Quotidiano Sanità, trasporti non urgenti dalle RSA (settembre 2026); Quotidiano Sanità e Italian Resuscitation Council, arresto cardiaco.\nAnimazione originale, disegni semplificati e in parte non in scala. Voce sintetica.\n\n#sanità #lombardia #8bit",
+  "inglese": {
+   "titolo": "What's inside Lombardy's health system? A day with an ambulance 🚑",
+   "descrizione": "A day on board Number Seven, a basic ambulance in Lombardy, Italy. What happens when you call 112, why an ambulance can sit still for hours, when the on-call doctor must visit you at home, and what happens when the map is empty.\n\n0:00 Seven in the morning\n0:25 What happens when you call 112\n2:00 The care home\n3:22 Queueing at the ER\n4:08 The on-call doctor: when a home visit is a duty\n6:14 The empty map\n7:08 Whose fault is it, and what can be done\n\nThe day, the people and the map are made up and simplified. The numbers are real and come from the sources listed in Italian. The line about care homes is an anonymous first-hand account, not a statistic.\n\nIn an emergency, or if in doubt, always call 112.\n\nOriginal animation, simplified drawings, partly not to scale. Synthetic voice."
+  },
+  "tag": [
+   "sanità",
+   "lombardia",
+   "ambulanza",
+   "112",
+   "116117",
+   "guardia medica",
+   "pronto soccorso",
+   "casa di riposo",
+   "8 bit",
+   "pixel art"
+  ],
+  "categoria": "27",
+  "privacy": "public",
+  "quando": "2027-01-03T14:00:00+01:00"
+ },
+ {
   "id": "intorno-ambulanza",
   "formato": "corto",
   "filone": "intorno",

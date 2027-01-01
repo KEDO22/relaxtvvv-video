@@ -45,6 +45,7 @@ Appunti già trovati. Per il lago di Como: il fondo è oltre 200 metri sotto il 
 ## DENTRO
 - [fatto 01/01/2027] I muri di casa: il topo e il buco largo come una matita
 - [fatto, esce 08/01/2027, chiesto da Valentin] Cosa c'è dentro un'ambulanza? (scheda AREU MOD 74 A)
+- [fatto, esce 03/01/2027, lungo, chiesto da Valentin] Cosa c'è dentro la sanità lombarda? Un giorno con un'ambulanza (112, case di riposo, pronto soccorso, guardia medica)
 - Un aereo, un aeroporto (il viaggio della valigia), una nave da crociera, un sottomarino, un treno ad alta velocità
 - Un faro, una diga, un castello, una piramide, la Statua della Libertà, un mulino
 - Un ascensore, un distributore di bibite, una serratura, un orologio, un estintore
