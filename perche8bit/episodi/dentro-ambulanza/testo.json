@@ -1,0 +1,14 @@
+{"scene": [
+ ["s1", ["Tagliamo a metà un'ambulanza.", "Dentro non c'è solo un letto."], 0.1],
+ ["s2", ["Prima, l'esame.", "In Lombardia la controllano con una scheda di ottantasei voci."], 0.2],
+ ["s3", ["Fuori è bianca, almeno per il settanta per cento.", "Con una fascia arancione che brilla."], 0.1],
+ ["s4", ["Per portarti via, ha sei modi diversi.", "Barella, cucchiaio, sedia, tavola, telo e materassino."], 0.2],
+ ["s5", ["L'ossigeno esce dal muro.", "Due bombole grandi dietro, e tre piccole da portare in giro."], 0.1],
+ ["s6", ["C'è pure un aspiratore.", "Non per le briciole: libera la bocca a chi non respira bene."], 0.2],
+ ["s7", ["Il defibrillatore legge il cuore.", "E ha le piastre anche per i bambini."], 0.1],
+ ["s8", ["Il ghiaccio non sta in freezer.", "Dai un pugno alla busta, e diventa fredda."], 0.3],
+ ["s9", ["E poi, sì: la padella e il pappagallo.", "Quello senza piume."], 0.4],
+ ["s10", ["C'è anche un naso elettronico.", "Sente il monossido, un gas che tu non puoi sentire."], 0.2],
+ ["s11", ["Ma il pezzo più importante non è nella scheda.", "Sono i soccorritori: in Lombardia, più di venticinquemila."], 0.2],
+ ["s12", ["E dentro la prossima, cosa guardiamo?", "Scrivilo nei commenti: la scegli tu."], 0.8]
+]}

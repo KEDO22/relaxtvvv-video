@@ -1,0 +1,16 @@
+{"scene": [
+ ["s1", ["Questa ambulanza sta partendo.", "Guarda cosa succede intorno."], 0.1],
+ ["s2", ["Ogni ambulanza copre un pezzo di mappa.", "In Lombardia, quelle di base sono circa trecentotrenta."], 0.1],
+ ["s3", ["Esempio: da una casa di riposo chiamano il centododici.", "Serve una trasfusione."], 0.1],
+ ["s4", ["Il paziente è stabile.", "E lì dentro ci sono infermieri, operatori e un medico."], 0.1],
+ ["s5", ["Non è un'urgenza: si poteva prenotare.", "Ma parte un'ambulanza del soccorso."], 0.1],
+ ["s6", ["In pronto soccorso resta ferma: ventotto minuti, in media.", "Nei picchi d'influenza, anche undici ore."], 0.1],
+ ["s7", ["Ora tre insieme: una trasfusione, un controllo, una febbre leggera.", "E la mappa è vuota."], 0.2],
+ ["s7b", ["Poi, di colpo: un incidente.", "Un bambino con le convulsioni.", "Un cuore che si ferma."], 0.2],
+ ["s7c", ["Le ambulanze partono da molto più lontano.", "E qui ogni minuto conta."], 0.4],
+ ["s8", ["E i casi non gravi sono tanti.", "A Milano, quasi sette interventi su dieci erano codici minori."], 0.1],
+ ["s9", ["La guardia medica potrebbe fare da filtro.", "Nel duemilaventuno aveva circa metà dei medici della media italiana."], 0.1],
+ ["s10", ["L'alternativa? Un trasporto prenotato, con un orario.", "O la trasfusione fatta lì, come già a Pavia."], 0.1],
+ ["s11", ["Ma se è grave, o hai un dubbio, chiama sempre il centododici."], 0.2],
+ ["s12", ["E intorno a te, chi c'è?", "Scrivilo nei commenti."], 0.8]
+]}

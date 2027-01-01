@@ -72,6 +72,32 @@
   "quando": "2027-01-01T18:30:00+01:00"
  },
  {
+  "id": "intorno-ambulanza",
+  "formato": "corto",
+  "filone": "intorno",
+  "file": "video/intorno-ambulanza.mp4",
+  "titolo": "Cosa c'è intorno a un'ambulanza? Guarda la mappa 🚑 #shorts",
+  "descrizione": "Ogni ambulanza copre un pezzo di territorio. Quando parte per qualcosa che si poteva prenotare, quel pezzo resta scoperto. Lo vediamo su una mappa: tre ambulanze via per chiamate non urgenti, poi arrivano tre emergenze vere.\n\nMappa e casi sono inventati e semplificati: nella realtà la centrale può spostare i mezzi e mandare anche automedica o elicottero. I numeri invece sono veri. Le ambulanze di base in Lombardia sono 329 (AREU, 2024). Nell'area di Milano, tra maggio e dicembre 2024, il 69 per cento degli interventi è risultato codice bianco o verde all'arrivo dell'equipaggio. I 28 minuti in pronto soccorso sono una media nei periodi ordinari. Le guardie mediche lombarde erano 997 nel 2021, circa 10 ogni 100mila abitanti. Non abbiamo trovato un conteggio pubblico di quante chiamate non urgenti arrivino dalle case di riposo. A volte l'invio in ospedale serve davvero, e lo decide il medico. Codice minore non vuol dire chiamata sbagliata.\n\nCosa sta cambiando: a settembre 2026 la Regione ha approvato una delibera per organizzare i trasporti non urgenti da queste strutture, e il 116117 è il numero per le cure non urgenti.\n\nIn emergenza, o nel dubbio, chiama sempre il 112. Resta in linea e segui le istruzioni dell'operatore.\n\nE intorno a te, chi c'è? Scrivilo nei commenti.\n\nFonti: AREU Lombardia, dati di attività 2024 (Forum Risk Management 2025); L'infermiere, rivista FNOPI, i codici non urgenti nella sala operativa di Milano (2025); Il Post su dati Agenas, le guardie mediche in Lombardia (2023); ASST Pavia, trasfusioni a domicilio o presso le RSA; Quotidiano Sanità, delibera sui trasporti non urgenti da RSA (settembre 2026).\nAnimazione originale, disegni semplificati e in parte non in scala. Voce sintetica.\n\n#ambulanza #lombardia #8bit",
+  "inglese": {
+   "titolo": "What's around an ambulance? Look at the map 🚑 #shorts",
+   "descrizione": "Every ambulance covers a piece of the map. When it leaves for something that could have been booked, that piece is left uncovered. We show it with an invented example: a non-urgent transfusion at a care home in Lombardy, Italy.\n\nThe map and the case are made up, the numbers are not: 329 basic ambulances in Lombardy (2024), and around Milan, from May to December 2024, 69 per cent of call-outs turned out to be minor codes once the crew arrived. Minor does not mean the call was wrong, and we found no public count of non-urgent calls from care homes.\n\nIn an emergency, or if in doubt, always call 112.\n\nWho's around you? Tell us in the comments.\n\nOriginal animation, simplified drawings, partly not to scale. Synthetic voice."
+  },
+  "tag": [
+   "ambulanza",
+   "112",
+   "lombardia",
+   "sanità",
+   "pronto soccorso",
+   "guardia medica",
+   "curiosità",
+   "8 bit",
+   "pixel art"
+  ],
+  "categoria": "27",
+  "privacy": "public",
+  "quando": "2027-01-04T18:30:00+01:00"
+ },
+ {
   "id": "sotto-como",
   "formato": "corto",
   "filone": "sotto",
@@ -95,6 +121,6 @@
   ],
   "categoria": "27",
   "privacy": "public",
-  "quando": "2027-01-04T18:30:00+01:00"
+  "quando": "2027-01-06T18:30:00+01:00"
  }
 ]
