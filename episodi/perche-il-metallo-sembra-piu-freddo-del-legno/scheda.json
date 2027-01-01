@@ -1,0 +1,29 @@
+{
+ "titolo": "Perché il metallo sembra più freddo del legno? 🧊 #shorts",
+ "descrizione": "Nella stessa stanza metallo e legno hanno la stessa temperatura, ma il metallo porta via il calore della mano molto più in fretta. Per lo stesso motivo un cubetto di ghiaccio, sul metallo, si scioglie prima.\n\nE perché in montagna fa più freddo, se sei più vicino al Sole? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "American Physical Society (Getting warmer, getting colder)",
+  "UC Santa Barbara, Physics Lecture Demonstrations (Amazing ice melting blocks)",
+  "HyperPhysics, Georgia State University (Steel and wood at zero Celsius)",
+  "University of Illinois, Physics Van (Cold metal)"
+ ],
+ "tag": [
+  "scienza",
+  "fisica",
+  "calore",
+  "temperatura",
+  "metallo",
+  "ghiaccio",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-non-sentiamo-la-terra-girare",
+ "domanda_domani": {
+  "testo": "E perché in montagna fa più freddo, se sei più vicino al Sole?",
+  "id_previsto": "perche-in-montagna-fa-piu-freddo",
+  "risposta_breve": "l'aria si scalda dal suolo; in alto è più rarefatta e più fredda",
+  "fonti": [
+   "BBC Science Focus (https://www.sciencefocus.com/planet-earth/why-is-it-colder-at-the-top-of-a-mountain-if-youre-closer-to-the-sun)",
+   "The Conversation (https://theconversation.com/curious-kids-why-is-air-colder-the-higher-up-you-go-116822)"
+  ]
+ }
+}

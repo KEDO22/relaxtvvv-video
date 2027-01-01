@@ -1,0 +1,29 @@
+{
+ "titolo": "Perché i fenicotteri sono rosa, se nascono grigi? 🦩 #shorts",
+ "descrizione": "Il rosa dei fenicotteri arriva dal cibo: alghe e piccoli crostacei contengono pigmenti chiamati carotenoidi, che il fegato trasforma e che si depositano in piume, zampe e becco. Senza quella dieta, il colore sbiadisce con il tempo.\n\nE perché in una conchiglia si sente il mare, anche in città? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Smithsonian's National Zoo (Why are flamingos pink? And other flamingo facts)",
+  "Smithsonian's National Zoo (10 things you didn't know about flamingos)",
+  "Smithsonian Magazine (For some species, you really are what you eat)",
+  "BBC Science Focus (Why are flamingos pink?)"
+ ],
+ "tag": [
+  "scienza",
+  "fenicotteri",
+  "animali",
+  "uccelli",
+  "biologia",
+  "natura",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-la-pioggia-ha-un-profumo",
+ "domanda_domani": {
+  "testo": "E perché in una conchiglia si sente il mare, anche in città?",
+  "id_previsto": "perche-nella-conchiglia-si-sente-il-mare",
+  "risposta_breve": "la conchiglia risuona e rinforza i rumori dell'ambiente; non è il sangue",
+  "fonti": [
+   "BBC Science Focus (https://www.sciencefocus.com/the-human-body/when-you-hold-a-shell-to-your-ear-what-makes-the-sea-sound/)",
+   "Live Science, con esperti di Oxford e Salford (https://www.livescience.com/33041-why-do-seashells-sound-like-the-ocean.html)"
+  ]
+ }
+}

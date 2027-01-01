@@ -249,5 +249,41 @@
     "categoria": "27",
     "privacy": "public",
     "quando": "2027-01-01T18:00:00+01:00"
+  },
+  {
+    "id": "perche-i-fenicotteri-sono-rosa",
+    "file": "video/perche-i-fenicotteri-sono-rosa.mp4",
+    "titolo": "Perché i fenicotteri sono rosa, se nascono grigi? 🦩 #shorts",
+    "descrizione": "Il rosa dei fenicotteri arriva dal cibo: alghe e piccoli crostacei contengono pigmenti chiamati carotenoidi, che il fegato trasforma e che si depositano in piume, zampe e becco. Senza quella dieta, il colore sbiadisce con il tempo.\n\nE perché in una conchiglia si sente il mare, anche in città? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.\n\nFonti: Smithsonian's National Zoo (Why are flamingos pink? And other flamingo facts); Smithsonian's National Zoo (10 things you didn't know about flamingos); Smithsonian Magazine (For some species, you really are what you eat); BBC Science Focus (Why are flamingos pink?).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "fenicotteri",
+      "animali",
+      "uccelli",
+      "biologia",
+      "natura",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2027-01-02T12:30:00+01:00"
+  },
+  {
+    "id": "perche-il-metallo-sembra-piu-freddo-del-legno",
+    "file": "video/perche-il-metallo-sembra-piu-freddo-del-legno.mp4",
+    "titolo": "Perché il metallo sembra più freddo del legno? 🧊 #shorts",
+    "descrizione": "Nella stessa stanza metallo e legno hanno la stessa temperatura, ma il metallo porta via il calore della mano molto più in fretta. Per lo stesso motivo un cubetto di ghiaccio, sul metallo, si scioglie prima.\n\nE perché in montagna fa più freddo, se sei più vicino al Sole? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.\n\nFonti: American Physical Society (Getting warmer, getting colder); UC Santa Barbara, Physics Lecture Demonstrations (Amazing ice melting blocks); HyperPhysics, Georgia State University (Steel and wood at zero Celsius); University of Illinois, Physics Van (Cold metal).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "fisica",
+      "calore",
+      "temperatura",
+      "metallo",
+      "ghiaccio",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2027-01-02T18:00:00+01:00"
   }
 ]
