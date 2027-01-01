@@ -17,22 +17,22 @@
 Quando una puntata esce scrivi [fatto] e la data. Quando una lista scende sotto 5 idee, aggiungine altre.
 
 ## Prossimi, in quest'ordine
-1. Short, lunedì 4 gennaio: Cosa c'è sotto Como?
-2. Short, mercoledì 6 gennaio: Cosa c'è dentro una caserma dei vigili del fuoco?
-3. Short, venerdì 8 gennaio: Cosa c'è intorno a Manhattan?
-4. Lungo, domenica 10 gennaio: Cosa c'è sotto l'Italia, parte due: Bologna, Orvieto, Matera, Catania
-5. Short, lunedì 11 gennaio: Cosa c'è sotto il lago di Como?
-6. Short, mercoledì 13 gennaio: Cosa c'è dentro una scala mobile?
-7. Short, venerdì 15 gennaio: Cosa c'è intorno ai cavi elettrici? (le palle arancioni)
-8. Lungo, domenica 17 gennaio: Cosa c'è sotto casa tua, fino al centro della Terra?
-9. Short, lunedì 18 gennaio: Cosa c'è sotto la Torre Eiffel?
+1. Short, mercoledì 6 gennaio: Cosa c'è dentro una caserma dei vigili del fuoco?
+2. Short, venerdì 8 gennaio: Cosa c'è intorno a Manhattan?
+3. Lungo, domenica 10 gennaio: Cosa c'è sotto l'Italia, parte due: Bologna, Orvieto, Matera, Catania
+4. Short, lunedì 11 gennaio: Cosa c'è sotto il lago di Como?
+5. Short, mercoledì 13 gennaio: Cosa c'è dentro una scala mobile?
+6. Short, venerdì 15 gennaio: Cosa c'è intorno ai cavi elettrici? (le palle arancioni)
+7. Lungo, domenica 17 gennaio: Cosa c'è sotto casa tua, fino al centro della Terra?
+8. Short, lunedì 18 gennaio: Cosa c'è sotto la Torre Eiffel?
 Se i fatti di un tema non reggono, passa a un altro della stessa lista.
 
-Appunti già trovati per Como: la città poggia su almeno 155 metri di sedimenti lasciati dopo l'ultima glaciazione (Università dell'Insubria, Ferrario e altri 2015) e si abbassa piano piano; sotto l'autosilo di viale Lecco ci sono le terme romane (Touring Club, UPEL); il torrente Cosia una volta passava da un'altra parte (Bini e altri 1986). Per il lago di Como: il fondo è oltre 200 metri sotto il livello del mare, e sotto il fondo c'è un canyon sepolto (da verificare meglio).
+Appunti già trovati. Per il lago di Como: il fondo è oltre 200 metri sotto il livello del mare, e sotto il fondo c'è un canyon sepolto (da verificare meglio).
 
 ## SOTTO
 - [fatto 30/12/2026] Sotto Venezia c'è una foresta
 - [fatto 31/12/2026, lungo] Cosa c'è sotto l'Italia: Venezia, Pisa, Napoli, Roma
+- [fatto, esce 04/01/2027] Cosa c'è sotto Como? (la talpa nella sonda, strato per strato fino a 180 metri)
 - Città italiane, una regione alla volta: Torino (le gallerie della cittadella), Milano (i navigli coperti), Bologna (i canali), Trieste (il fiume che sparisce), Genova, Modena (la città romana più in basso), Siena (i bottini), Perugia (le strade nella rocca), Orvieto (la rupe di grotte), Osimo o Camerano, Matera (le cisterne), Lecce, Catania (la lava e il fiume), Palermo (i canali scavati a mano), Cagliari, Aosta, Trento
 - Città del mondo: Parigi (le cave), Londra, New York, Istanbul (la cisterna), Città del Messico (il lago), Amsterdam (i pali)
 - Il Colosseo, le piramidi, la Statua della Libertà, il Duomo di Milano

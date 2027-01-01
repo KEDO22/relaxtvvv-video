@@ -1,0 +1,15 @@
+{"scene": [
+ ["s1", ["Facciamo un buco in mezzo a Como.", "E vediamo cosa esce."], 0.1],
+ ["s2", ["La roccia è qui, sui monti intorno.", "Ma sotto la città, dov'è?"], 0.2],
+ ["s3", ["Primi dieci metri: roba nostra.", "Muri, cocci, terra portata."], 0.2],
+ ["s4", ["Sotto un vecchio teatro, un vaso.", "Dentro, mille monete d'oro romane."], 0.5],
+ ["s5", ["Sotto un autosilo, le terme.", "Tu parcheggi, e sotto i romani facevano il bagno."], 0.3],
+ ["s6", ["A venti metri, sabbia e ghiaia.", "Le ha portate un torrente."], 0.2],
+ ["s7", ["Poi il fango, scuro e molle.", "Una palude, con legni di oltre diecimila anni fa."], 0.2],
+ ["s8", ["A cinquanta metri, argilla.", "E dentro, dei sassi. Chi ce li ha messi?"], 0.3],
+ ["s9", ["Il ghiaccio.", "Galleggiava su un lago antico, si scioglieva, e mollava i sassi."], 0.3],
+ ["s10", ["E la roccia? A centottanta metri.", "Il Duomo ci starebbe due volte."], 0.4],
+ ["s11", ["Insomma, Como sta su un cuscino.", "E si schiaccia, di pochi millimetri l'anno."], 0.2],
+ ["s12", ["Ma negli anni Sessanta, dieci volte più in fretta.", "Succhiavamo l'acqua da sotto.", "Poi abbiamo smesso."], 0.3],
+ ["s13", ["E sotto la tua città, cosa c'è?", "Scrivilo: il prossimo buco lo scegli tu."], 0.8]
+]}
