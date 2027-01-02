@@ -46,13 +46,34 @@ def b7(im, d, t, T, F):
     piatto(d, (180, 50, 66), (194, 62, 76), t, 1); telefono(d, 84, 108, '112', (44, 70, 120)); squilli(d, 84, 108, t, BIANCO, 2); u = ease((t - .9) / .25); t > .9 and grande(im, '0 EURO', 214, 84 - round(20 * (1 - u)), 3, GIALLO, 3, 'c')
 ev('b7', .1, 'squillo'); ev('b7', 1.1, 'boom'); ev('b7', 1.3, 'premio')
 def b8(im, d, t, T, F):
-    d.rectangle((0, 0, W, H), fill=(18, 16, 30)); d.polygon([(70, 0), (100, 0), (150, 164), (20, 164)], fill=(44, 40, 62)); d.ellipse((20, 156, 150, 172), fill=(60, 54, 80)); N_ = (26, 22, 38); q = Image.new('RGBA', (7, 11)); s = spr(_s_ombra, dict(h=N_, p=N_, k=N_, c=N_, y=(70, 50, 40), j=N_, n=N_)); s = s.resize((49, 77), 0); paste(im, s, 60, 88); d = ImageDraw.Draw(im); d.rectangle((110, 150, 134, 164), fill=(90, 90, 110), outline=NERO); [d.ellipse((x - 4, 153, x + 4, 161), outline=BIANCO) for x in (117, 127)]; a = t * 5; [d.line((x, 157, x + 3 * math.cos(a), 157 + 3 * math.sin(a)), fill=BIANCO) for x in (117, 127)]; int(t * 2) % 2 and d.ellipse((120, 145, 124, 149), fill=ROS)
-    b, c = F[1][0], F[2][0]
-    if b < t < c + 9:
+    d.rectangle((0, 0, W, H), fill=(18, 16, 30)); b, c = F[1][0], F[2][0]; N_ = (26, 22, 38); L = ((84, 7, 0), (40, 5, .9), (128, 5, 1.3), (18, 4, 1.7), (152, 4, 2.0), (62, 4, 2.3), (106, 4, 2.6)); d.polygon([(50, 0), (120, 0), (168, 168), (2, 168)], fill=(76, 68, 102)); d.ellipse((2, 156, 168, 174), fill=(92, 84, 120))
+    for k, (x, z, q) in sorted(enumerate(L), key=lambda v: v[1][1]):
+        if t >= q: v = spr(_s_ombra, dict(h=N_, p=N_, k=N_, c=N_, y=((120, 74, 40), (70, 50, 40))[k % 2], j=N_, n=N_)); v = v.resize((7 * z, 11 * z), 0); paste(im, v, x - v.width // 2, 166 - v.height - (round(abs(math.sin(t * 6 + k)) * 2) if t > b and int(t * 2 + k) % 3 == 0 else 0))
+    d = ImageDraw.Draw(im)
+    if b < t:
         n = min(18, int((t - b) / .24)) if t < c else 18
-        for i in range(n): x, y = 176 + i % 6 * 22, 66 + i // 6 * 26; d.rounded_rectangle((x - 8, y - 8, x + 8, y + 10), 2, fill=(80, 74, 110), outline=NERO); d.polygon([(x - 7, y - 1), (x + 7, y - 1), (x, y - 7)], fill=(190, 130, 210)); d.rectangle((x - 5, y - 1, x + 5, y + 7), fill=(250, 222, 160)); d.ellipse((x + 4, y - 9, x + 10, y - 3), fill=VERDE if i % 3 else BIANCO, outline=NERO)
-    if t > c: [moneta_(d, 180 + i * 18, 152 + round(2 * math.sin(t * 5 + i)), 6) for i in range(7)]; d.line((172, 142, 300, 162), fill=ROS, width=4)
-    cartello(d, 236, 168, 'testimonianza', GRIGIO, (18, 16, 30))
+        for i in range(n): x, y = 190 + i % 6 * 21, 66 + i // 6 * 26; d.rounded_rectangle((x - 8, y - 8, x + 8, y + 10), 2, fill=(80, 74, 110), outline=NERO); d.polygon([(x - 7, y - 1), (x + 7, y - 1), (x, y - 7)], fill=(190, 130, 210)); d.rectangle((x - 5, y - 1, x + 5, y + 7), fill=(250, 222, 160)); d.ellipse((x + 4, y - 9, x + 10, y - 3), fill=VERDE if i % 3 else BIANCO, outline=NERO)
+    if t > c: [moneta_(d, 190 + i * 18, 152 + round(2 * math.sin(t * 5 + i)), 6) for i in range(7)]; d.line((182, 142, 308, 162), fill=ROS, width=4)
+def provetta(d, cx, y, h=78, s='K+'): d.rounded_rectangle((cx - 10, y, cx + 10, y + h), 9, fill=(226, 240, 246), outline=NERO); d.rounded_rectangle((cx - 7, y + h // 3, cx + 7, y + h - 3), 6, fill=ROS); d.rectangle((cx - 13, y - 4, cx + 13, y + 4), fill=TEAL, outline=NERO); text(d, s, cx + 1, y + h // 2, BIANCO, 8, 'c')
+def saturi(d, cx, y, giu=True, t=0): d.rounded_rectangle((cx - 28, y, cx + 28, y + 44), 5, fill=(50, 60, 90), outline=NERO); d.rectangle((cx - 23, y + 5, cx + 23, y + 26), fill=NERO); text(d, 'O2', cx - 9, y + 12, CIANO, 8, 'c'); freccia(d, cx + 12, y + 12 + int(t * 6) % 3, 'giu' if giu else 'su', ROS if giu else VERDE, 6); d.ellipse((cx - 5, y + 30, cx + 5, y + 40), fill=ROS if giu and int(t * 5) % 2 else VERDE if not giu else (90, 40, 50), outline=NERO)
+def b8a(im, d, t, T, F):
+    (a, a2), (b, b2) = F; piatto(d, (70, 52, 96), (80, 60, 110), t); q = (a, a2 - .9, b, b2 - 1.3)
+    for k in range(4):
+        if t > q[k]:
+            x = 8 + k * 78; cx = x + 35; tr = round(math.sin(t * 40)) if k == 0 else 0; d.rounded_rectangle((x + tr, 60, x + 70 + tr, 158), 6, fill=((250, 222, 190), (236, 226, 246), (226, 240, 226), (214, 232, 246))[k], outline=NERO)
+            if k == 0: icona2(d, cx + tr, 98, 'febbre', 3)
+            elif k == 1: icona2(d, cx - 6, 100, 'schiena', 3)
+            elif k == 2: provetta(d, cx, 68, 66)
+            else: saturi(d, cx, 78, True, t)
+            text(d, ('TREMORI', 'SCIATICA', 'POTASSIO', 'OSSIGENO')[k], cx + 1 + tr, 144, NERO, 8, 'c')
+_f = fr('b8a')[0]; [ev('b8a', q, 'pianta', i * 2) for i, q in enumerate((_f[0][0], _f[0][1] - .9, _f[1][0], _f[1][1] - 1.3))]
+def b8b(im, d, t, T, F):
+    b, c = F[1][0] - .1, F[2][0] - .1
+    if t < b: piatto(d, (150, 36, 54), (164, 46, 64), t, 1); provetta(d, 74, 66, 84); saturi(d, 160, 84, True, t); cuore(im, 250, 108, 7 if int(t * 5) % 2 else 6); d = ImageDraw.Draw(im); d.polygon([(284, 88), (310, 88), (297, 62)], fill=GIALLO, outline=NERO); text(d, '!', 298, 76, NERO, 8, 'c')
+    elif t < c: stanza(d, (226, 236, 226), (214, 228, 216), (150, 116, 92)); letto(im, 96, 160, t, 2); pers(im, 60, 162, k=5, posa=int(t * 3) % 2 * 0, **INF); dottore(im, 262, 162, 0, 5, True); d = ImageDraw.Draw(im); d.rectangle((166, 64, 210, 90), fill=NERO, outline=GRIGIO); d.line([(168 + i, 78 - (10 if (i - int(t * 30)) % 20 in (4, 5) else 0)) for i in range(40)], fill=VERDE)
+    else:
+        u = ease((t - c - .5) / 1.6); d.rectangle((0, 0, W, H), fill=(206, 226, 230)); [d.line((x, 0, x, H), fill=(188, 210, 216)) for x in range(0, W, 30)]; d.rounded_rectangle((70, 62, 104, 176), 16, fill=(236, 244, 244), outline=NERO); text(d, 'O2', 88, 116, TEAL, 8, 'c'); d.rectangle((104, 84, 130, 92), fill=GRIG2, outline=NERO); d.ellipse((126, 62, 176, 112), fill=BIANCO, outline=NERO, width=2); a = -2.6 + 2.0 * u; d.arc((132, 68, 170, 106), 200, 340, fill=VER, width=3); d.line((151, 87, 151 + 16 * math.cos(a), 87 + 16 * math.sin(a)), fill=ROS, width=2); dottore(im, 226, 166, 0, 6, True); d = ImageDraw.Draw(im); d.line((204, 134, 174, 104), fill=(240, 190, 150), width=6); cartello(d, 284, 74, 'MEDICO', NERO, GIALLO)
+_f = fr('b8b')[0]; ev('b8b', .1, 'boom'); ev('b8b', .9, 'errore'); ev('b8b', _f[1][0] - .1, 'blip2'); ev('b8b', _f[2][0] + .4, 'vento'); ev('b8b', _f[2][0] + 2.1, 'premio')
 _s_ombra = ["..hhh..", ".hhhhh.", "..ppp..", "..ppp..", ".ccccc.", "cyyyyyc", "c.ccc.c", "..jjj..", "..j.j..", "..j.j..", "..n.n.."]
 _f = fr('b8')[0]; ev('b8', .1, 'click'); [ev('b8', _f[1][0] + i * .24, 'squillo' if i % 6 == 0 else 'blip2', i) for i in range(18)]; ev('b8', _f[2][0], 'moneta', 2)
 def b9(im, d, t, T, F):
@@ -125,3 +146,10 @@ def c6(im, d, t, T, F):
         if t > .8 + i * .5: met(im, 92 + i * 62, y + 7 + round(2 * math.sin(t * 3 + i)), amb(t, False, ('7', '4', '9')[i], True, umore=1), k=.62)
     if u > .97: d = ImageDraw.Draw(im); [goccia(d, 46 + i * 228, 92 + (t * 50 + i * 20) % 70, 1, (70, 150, 216)) for i in (0, 1)]
 ev('c6', .3, 'gorgo2'); ev('c6', 1.3, 'gorgo2'); ev('c6', 2.6, 'gorgo2'); [ev('c6', 5 + i * .35, 'goccia', i) for i in range(5)]
+
+def c7(im, d, t, T, F):
+    b = F[1][0]; u = t; citta(im, d, t, 'sera', 0); ospedale(d, 10, 150, 122, 88, True); d.rectangle((244, 98, 306, 150), fill=(250, 226, 170), outline=NERO); d.polygon([(236, 98), (314, 98), (275, 70)], fill=(200, 92, 66), outline=NERO); porta(d, 264, 150, 22, 38, LEG['d'], 1)
+    for i in range(9):
+        v = (t * .24 + i * .125) % 1.12; x = 104 + v * 170; i < 9 and v < 1 and pers(im, x, 164 + i % 2 * 5, VEST[i % 6][0], VEST[i % 6][1], VEST[i % 6][2], int(t * 7 + i) % 2, k=2, p=PEL4[i % 4])
+    if t > b: met(im, 176, 148, amb(t, False, umore=1), k=.85); orologio(ImageDraw.Draw(im), 176, 80, 20, t * 90)
+[ev('c7', .2 + i * .25, 'passo', i) for i in range(20)]; ev('c7', fr('c7')[0][1][0] + .2, 'spento')

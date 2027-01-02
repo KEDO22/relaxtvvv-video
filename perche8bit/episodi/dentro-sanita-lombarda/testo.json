@@ -27,8 +27,10 @@
  ["b5", ["Si chiama trasporto secondario.", "Ha un orario, e non toglie ambulanze a chi sta male."], 0.4],
  ["b6", ["Però, qualcuno lo deve pagare.", "A volte la struttura. A volte la famiglia."], 0.3],
  ["b7", ["Il centododici, invece, è gratis."], 0.7],
- ["b8", ["E qui c'è un racconto, di chi queste chiamate le vive ogni giorno.", "Dice: dalle case di riposo ci chiamano spessissimo, per codici minori.", "Anche per non pagare il trasporto."], 0.5],
- ["b9", ["È una testimonianza, non una statistica.", "Un conteggio pubblico, noi, non l'abbiamo trovato. E servirebbe."], 0.4],
+ ["b8", ["E qui ci sono i racconti. Non di uno: di tanti soccorritori.", "Dicono: dalle case di riposo ci chiamano spessissimo, per codici minori.", "Anche per non pagare il trasporto."], 0.5],
+ ["b8a", ["Si esce per una febbre con i tremori. Per una sciatalgia.", "Per un esame con il potassio alto. Perché l'ossigeno è sceso."], 0.4],
+ ["b8b", ["Attenzione: il potassio alto, o l'ossigeno che scende, possono essere cose serie.", "Ma spesso, dicono i soccorritori, si potevano seguire lì.", "A volte bastava regolare l'ossigeno. Però lo decide un medico, e in fretta."], 0.5],
+ ["b9", ["Sono testimonianze, non una statistica.", "Un conteggio pubblico, noi, non l'abbiamo trovato. E servirebbe."], 0.4],
  ["b10", ["Non tutte fanno così. E a volte l'ospedale serve davvero, e subito:", "una caduta, il respiro corto, un esame del sangue pericoloso."], 0.4],
  ["b11", ["Ma Aldo poteva partire domani, alle dieci, con calma.", "Invece parte adesso. Con la Sette."], 0.8],
 
@@ -38,6 +40,8 @@
  ["c4", ["Nell'ultima settimana intera di dicembre, nei pronto soccorso lombardi,", "sono entrate quasi ottantamila persone.", "Una su quattro, con un mezzo di soccorso."], 0.4],
  ["c5", ["E la fila non nasce solo davanti. Nasce anche dietro.", "Chi va ricoverato resta lì, perché nei reparti non c'è un letto."], 0.3],
  ["c6", ["È come un lavandino con lo scarico tappato.", "L'acqua sale. E le ambulanze restano fuori, ferme."], 0.8],
+
+ ["c7", ["E alla fine? La maggior parte di chi entra, poi torna a casa.", "Magari dopo ore. E dopo aver fermato un'ambulanza."], 0.7],
 
  ["d1", ["Ore venti. Il tuo medico di famiglia ha chiuso.", "Ti sale la febbre. Chi chiami?"], 0.4],
  ["d2", ["La guardia medica. Il nome vero è continuità assistenziale.", "È il medico della notte, e dei giorni di festa."], 0.3],
@@ -49,6 +53,10 @@
  ["d8", ["Ma se i sintomi sono seri, e serve una visita, deve venire.", "Non è una cortesia. È un obbligo."], 0.6],
  ["d9", ["E non lo diciamo noi. Lo dice la Cassazione.", "Una notte, in un albergo, sei bambini stanno male.", "Il medico di turno non va a vederli. Condannato."], 0.5],
  ["d10", ["E rispondere solo: chiami l'ambulanza, può non bastare.", "I giudici hanno detto anche questo."], 0.4],
+ ["d10a", ["Anche qui, i soccorritori raccontano. Una schiena bloccata, da giorni e giorni.", "La persona non riesce ad alzarsi dal letto. In ambulatorio, non ci può andare."], 0.3],
+ ["d10b", ["Il medico potrebbe uscire, visitarla, e se è il caso, farle una puntura per il dolore.", "Invece, dicono, finisce in pronto soccorso. In ambulanza."], 0.5],
+ ["d10c", ["Oppure, una notte di vomito che non si ferma.", "A volte, dopo la visita, basta una puntura, e si dorme nel proprio letto.", "Altre volte no, e serve l'ospedale. Ma qualcuno deve venire a vedere."], 0.5],
+ ["d10d", ["E poi c'è la guardia medica che non risponde.", "O che risponde, e chiama il centododici al posto tuo."], 0.5],
  ["d11", ["Eppure, a casa, ci si va poco.", "In quattro centrali lombarde, a fine duemilaventiquattro,", "la visita a domicilio era una risposta su cento."], 0.5],
  ["d12", ["È solo cattiva volontà? Guarda quanti sono.", "In Italia, nel duemilaventuno, c'erano diciotto guardie mediche ogni centomila abitanti.", "In Lombardia, dieci."], 0.4],
  ["d13", ["A Bergamo, nel duemilaventitré, una notte è rimasto un medico solo.", "Se esce per te, chi risponde a tutti gli altri?"], 0.4],

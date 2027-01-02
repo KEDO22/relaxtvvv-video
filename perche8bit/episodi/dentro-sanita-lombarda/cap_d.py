@@ -115,3 +115,29 @@ def d15(im, d, t, T, F):
 ev('d15', .3, 'squillo'); ev('d15', 1.3, 'squillo'); [ev('d15', fr('d15')[0][1][0] + i * .18, 'tasto', p) for i, p in enumerate((0, 0, 2))]
 def d16(im, d, t, T, F): citta(im, d, t, 'notte', 120); x = -40 + 110 * t; met(im, x, 168 + int(t * 12) % 2, amb(t, True, umore=1), k=1.3); simbolo(ImageDraw.Draw(im), x + 4, 84, 'febbre')
 ev('d16', .05, 'nino'); ev('d16', 1.5, 'nino')
+
+def siringa(d, x, y, f=1): d.rectangle((x - 14, y - 4, x + 10, y + 4), fill=(226, 240, 246), outline=NERO); d.rectangle((x - 12, y - 2, x + 2, y + 2), fill=(120, 200, 190)); d.line((x + 10 * f, y, x + 22 * f, y), fill=GRIG2, width=1); d.line((x - 14 * f, y, x - 22 * f, y), fill=NERO, width=2); d.line((x - 22 * f, y - 5, x - 22 * f, y + 5), fill=NERO, width=2)
+def d10a(im, d, t, T, F):
+    b = F[1][0]; camera(im, d, t); letto(im, 92, 160, t, 2, h=(120, 70, 40)); d = ImageDraw.Draw(im)
+    for i in range(3):
+        if (int(t * 6) + i) % 3: x = 150 + i * 20; d.polygon([(x, 100), (x + 10, 104), (x + 4, 110), (x + 14, 118), (x - 2, 112), (x + 3, 106)], fill=ROS, outline=NERO)
+    n = min(6, 1 + int(max(0, t - 1.6) / .45)); d.rectangle((24, 58, 76, 106), fill=BIANCO, outline=NERO); d.rectangle((24, 58, 76, 70), fill=ROS, outline=NERO); text(d, 'GIORNO', 51, 61, BIANCO, 8, 'c'); text(d, str(n), 51, 80, NERO, 16, 'c')
+    if t > b + 1.9: d.rounded_rectangle((120, 54, 212, 78), 6, fill=BIANCO, outline=NERO); d.polygon([(126, 78), (138, 78), (120, 92)], fill=BIANCO); text(d, 'NON RIESCO', 166, 63, NERO, 8, 'c')
+[ev('d10a', 1.6 + i * .45, 'click') for i in range(6)]; ev('d10a', fr('d10a')[0][1][0], 'errore')
+def d10b(im, d, t, T, F):
+    b = F[1][0] - .1
+    if t < b: camera(im, d, t); letto(im, 60, 160, t, 2, h=(120, 70, 40)); u = ease((t - .2) / 1.4); dottore(im, 330 - 106 * u, 164, int(t * 7) % 2 if u < 1 else 0, 5, True); d = ImageDraw.Draw(im); t > 2.3 and siringa(d, 186, 104 + round(2 * math.sin(t * 4)), -1)
+    else: citta(im, d, t, 'notte', 130); x = -30 + 84 * (t - b); met(im, x, 168 + int(t * 12) % 2, amb(t, True, umore=1), k=1.3); d = ImageDraw.Draw(im); simbolo(d, x, 84, 'schiena'); icona(d, 300, 124, 'H')
+[ev('d10b', .2 + i * .22, 'passo', i) for i in range(6)]; ev('d10b', 2.3, 'sale', 6); ev('d10b', fr('d10b')[0][1][0], 'nino'); ev('d10b', fr('d10b')[0][1][0] + 1.45, 'nino')
+def d10c(im, d, t, T, F):
+    b, c = F[1][0] - .1, F[2][0] - .1
+    if t < b: camera(im, d, t); w = round(2 * math.sin(t * 9)); pers(im, 130, 162 + abs(w), k=5, p=(190, 210, 140), **{k: v for k, v in MAL.items()}); d = ImageDraw.Draw(im); d.polygon([(150, 138), (186, 138), (180, 162), (156, 162)], fill=(90, 130, 200), outline=NERO); d.ellipse((150, 133, 186, 143), fill=(60, 90, 150), outline=NERO); [d.ellipse((60 + i * 22, 74 + round(4 * math.sin(t * 5 + i)), 70 + i * 22, 84 + round(4 * math.sin(t * 5 + i))), outline=(170, 210, 110), width=2) for i in range(4)]; orologio(d, 40, 110, 18, 120 + t * 60)
+    elif t < c: camera(im, d, t); letto(im, 60, 160, t, 2, h=(120, 70, 40)); dottore(im, 232, 164, 0, 5, True); d = ImageDraw.Draw(im); u = t - b; siringa(d, 196, 108, -1) if u < 2 else [text(d, 'z', 96 + int(v * 26) + i * 3, int(106 - v * 44), BIANCO, 8) for i in range(3) for v in [(t * .5 + i * .33) % 1]]
+    else:
+        piatto(d, (40, 52, 92), (46, 60, 104), t); dottore(im, 160, 166, 0, 5); d = ImageDraw.Draw(im); k = int(t * 2) % 2; d.rectangle((32, 96, 82, 140), fill=(250, 226, 170), outline=NERO); d.polygon([(24, 96), (90, 96), (57, 70)], fill=(200, 92, 66), outline=NERO); d.rectangle((50, 116, 64, 140), fill=LEG['d'], outline=NERO); ospedale(d, 210, 140, 104, 66); freccia(d, 116, 122, 'sx', GIALLO if not k else GRIG2, 8); freccia(d, 194, 122, 'dx', GIALLO if k else GRIG2, 8); text(d, '?', 161, 76, GIALLO, 16, 'c', NERO)
+ev('d10c', .2, 'bolla' if False else 'gorgo2'); ev('d10c', 1.3, 'gorgo2'); ev('d10c', fr('d10c')[0][1][0] + 1.9, 'premio'); [ev('d10c', fr('d10c')[0][2][0] + i * .5, 'blip2', i) for i in range(5)]
+def d10d(im, d, t, T, F):
+    b = F[1][0] - .1
+    if t < b: piatto(d, (36, 40, 80), (42, 46, 92), t); x = 90 + (round(3 * math.sin(t * 50)) if t % .7 < .45 else 0); telefono(d, x, 112, '116|117'); squilli(d, 90, 112, t, GRIG2); d.rectangle((188, 74, 280, 150), fill=(70, 96, 150), outline=NERO); d.rectangle((210, 90, 258, 150), fill=(255, 232, 170), outline=NERO); d.rectangle((216, 132, 252, 137), fill=LEG['m'], outline=NERO); d.rectangle((226, 122, 242, 132), fill=ROS, outline=NERO); int(t * 6) % 2 and [d.line((234 + a * 10, 116, 234 + a * 14, 110), fill=NERO) for a in (-1, 0, 1)]
+    else: piatto(d, (120, 46, 80), (134, 54, 90), t, 1); dottore(im, 84, 166, 0, 6); d = ImageDraw.Draw(im); n = min(3, int((t - b - .9) / .25) + 1) if t > b + .9 else 0; telefono(d, 138, 116, '112'[:n] or '...', ROS if n == 3 else (44, 70, 120)); n == 3 and (squilli(d, 138, 116, t, BIANCO, 2), met(im, 236 + 14 * math.sin(t * 2), 158, amb(t, True, '4', True, umore=1), k=1.1))
+[ev('d10d', .1 + i * .75, 'squillo') for i in range(3)]; [ev('d10d', fr('d10d')[0][1][0] + .8 + i * .25, 'tasto', p) for i, p in enumerate((0, 0, 2))]; ev('d10d', fr('d10d')[0][1][0] + 1.5, 'nino')
