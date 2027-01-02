@@ -285,5 +285,41 @@
     "categoria": "27",
     "privacy": "public",
     "quando": "2027-01-02T18:00:00+01:00"
+  },
+  {
+    "id": "perche-nella-conchiglia-si-sente-il-mare",
+    "file": "video/perche-nella-conchiglia-si-sente-il-mare.mp4",
+    "titolo": "Perché nella conchiglia si sente il mare? 🐚 #shorts",
+    "descrizione": "Non è il mare, e non è il sangue che scorre: sono i rumori intorno a te. Rimbalzano dentro la conchiglia, che rinforza solo certe frequenze. Funziona anche con una tazza vuota, mentre in una camera isolata dai suoni (quella dell'Università di Salford misura -12,4 decibel) non si sentirebbe niente.\n\nE perché il ragno non resta incollato alla sua tela? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.\n\nFonti: Live Science, con esperti di acustica delle università di Oxford e Salford (Why do seashells sound like the ocean?); HowStuffWorks (Why can you hear the ocean when holding a seashell to your ear?); University of Salford, Acoustic Testing (Anechoic Chamber).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "conchiglia",
+      "suono",
+      "mare",
+      "fisica",
+      "acustica",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2027-01-03T10:30:00+01:00"
+  },
+  {
+    "id": "perche-in-montagna-fa-piu-freddo",
+    "file": "video/perche-in-montagna-fa-piu-freddo.mp4",
+    "titolo": "Perché in montagna fa più freddo? 🏔️ #shorts",
+    "descrizione": "Salire di qualche chilometro non ti avvicina davvero al Sole, che è a circa 150 milioni di chilometri. L'aria si scalda soprattutto dal terreno: salendo trova meno pressione, si espande e si raffredda, in media di 6,5 °C ogni mille metri nei primi dieci chilometri circa.\n\nE perché il miele può durare anni, senza andare a male? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.\n\nFonti: Penn State University, METEO 3 (Earth as a temperature controller); Hong Kong Observatory (The higher you climb, the colder it gets, explained); James Renwick, Victoria University of Wellington, su Daily Maverick (Cold mountains, hot air: it's all about pressure).\nAnimazione originale, schema semplificato. Voce sintetica.\n\n#scienza #curiosità",
+    "tag": [
+      "scienza",
+      "montagna",
+      "freddo",
+      "atmosfera",
+      "meteo",
+      "sole",
+      "curiosità scientifiche"
+    ],
+    "categoria": "27",
+    "privacy": "public",
+    "quando": "2027-01-03T18:00:00+01:00"
   }
 ]

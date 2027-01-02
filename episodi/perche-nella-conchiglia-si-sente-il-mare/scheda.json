@@ -1,0 +1,28 @@
+{
+ "titolo": "Perché nella conchiglia si sente il mare? 🐚 #shorts",
+ "descrizione": "Non è il mare, e non è il sangue che scorre: sono i rumori intorno a te. Rimbalzano dentro la conchiglia, che rinforza solo certe frequenze. Funziona anche con una tazza vuota, mentre in una camera isolata dai suoni (quella dell'Università di Salford misura -12,4 decibel) non si sentirebbe niente.\n\nE perché il ragno non resta incollato alla sua tela? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Live Science, con esperti di acustica delle università di Oxford e Salford (Why do seashells sound like the ocean?)",
+  "HowStuffWorks (Why can you hear the ocean when holding a seashell to your ear?)",
+  "University of Salford, Acoustic Testing (Anechoic Chamber)"
+ ],
+ "tag": [
+  "scienza",
+  "conchiglia",
+  "suono",
+  "mare",
+  "fisica",
+  "acustica",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-i-fenicotteri-sono-rosa",
+ "domanda_domani": {
+  "testo": "E perché il ragno non resta incollato alla sua tela?",
+  "id_previsto": "perche-il-ragno-non-si-incolla-alla-sua-tela",
+  "risposta_breve": "solo la spirale è appiccicosa; peli ramificati, rivestimento antiaderente e passi delicati",
+  "fonti": [
+   "Smithsonian Tropical Research Institute (https://dashboard.si.edu/newsdesk/releases/why-spiders-do-not-stick-their-own-sticky-web-sites)",
+   "NPR, Science Friday (https://www.npr.org/transcripts/149698702)"
+  ]
+ }
+}

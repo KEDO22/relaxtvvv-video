@@ -1,0 +1,28 @@
+{
+ "titolo": "Perché in montagna fa più freddo? 🏔️ #shorts",
+ "descrizione": "Salire di qualche chilometro non ti avvicina davvero al Sole, che è a circa 150 milioni di chilometri. L'aria si scalda soprattutto dal terreno: salendo trova meno pressione, si espande e si raffredda, in media di 6,5 °C ogni mille metri nei primi dieci chilometri circa.\n\nE perché il miele può durare anni, senza andare a male? Scrivi la tua ipotesi nei commenti. La risposta domani sul canale.",
+ "fonti": [
+  "Penn State University, METEO 3 (Earth as a temperature controller)",
+  "Hong Kong Observatory (The higher you climb, the colder it gets, explained)",
+  "James Renwick, Victoria University of Wellington, su Daily Maverick (Cold mountains, hot air: it's all about pressure)"
+ ],
+ "tag": [
+  "scienza",
+  "montagna",
+  "freddo",
+  "atmosfera",
+  "meteo",
+  "sole",
+  "curiosità scientifiche"
+ ],
+ "risponde_a": "perche-il-metallo-sembra-piu-freddo-del-legno",
+ "domanda_domani": {
+  "testo": "E perché il miele può durare anni, senza andare a male?",
+  "id_previsto": "perche-il-miele-dura-anni",
+  "risposta_breve": "pochissima acqua, acidità e acqua ossigenata prodotta da un enzima delle api; solo se resta chiuso",
+  "fonti": [
+   "Smithsonian Magazine (https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/)",
+   "Washington State University, Ask Dr. Universe (https://askdruniverse.wsu.edu/2022/10/07/honey-last-forever/)"
+  ]
+ }
+}
